@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "artificial-analysis": {
+      "type": "streamable-http",
+      "url": "https://mcp.artificialanalysis.ai/mcp",
+      "headers": {},
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "language:read",
+              "media:read"
+            ],
+            "defaultScopes": [
+              "language:read",
+              "media:read",
+              "offline_access"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

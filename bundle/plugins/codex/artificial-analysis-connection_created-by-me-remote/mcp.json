@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "artificial-analysis": {
+      "type": "streamable-http",
+      "url": "https://mcp.artificialanalysis.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "language:read",
+              "media:read"
+            ],
+            "defaultScopes": [
+              "language:read",
+              "media:read",
+              "offline_access"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

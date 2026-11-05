@@ -1,0 +1,26 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "LinkedIn"
+  },
+  "description": "Look up any professional on LinkedIn without leaving ChatGPT. See their title, company, location and follower count — then tap through to their full LinkedIn profile to connect.",
+  "interface": {
+    "capabilities": [],
+    "category": "Other",
+    "defaultPrompt": [
+      "Who's Kira Oliver?",
+      "Who’s Sujay?",
+      "Tell me about Rowen at LinkedIn to prep for my interview."
+    ],
+    "developerName": "LinkedIn",
+    "displayName": "LinkedIn",
+    "longDescription": "Look up any professional on LinkedIn without leaving ChatGPT. See their title, company, location and follower count — then tap through to their full LinkedIn profile to connect.",
+    "privacyPolicyURL": "https://www.linkedin.com/legal/privacy-policy",
+    "shortDescription": "Find the right professional",
+    "supportURL": "https://www.linkedin.com/help/linkedin",
+    "termsOfServiceURL": "https://www.linkedin.com/legal/user-agreement",
+    "websiteURL": "https://www.linkedin.com"
+  },
+  "name": "app-69949aa62bf48191be5e57a01202beca",
+  "version": "1.0.0"
+}

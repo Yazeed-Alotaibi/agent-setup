@@ -1,0 +1,18 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "App developer"
+  },
+  "description": "n8n - Yazeed",
+  "interface": {
+    "capabilities": [],
+    "category": "Other",
+    "defaultPrompt": null,
+    "developerName": "App developer",
+    "displayName": "n8n - Yazeed",
+    "longDescription": "n8n - Yazeed",
+    "shortDescription": "n8n - Yazeed"
+  },
+  "name": "dev-6a9dd5bf6d28819199f82010fbbca19d",
+  "version": "1.0.0"
+}

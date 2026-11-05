@@ -1,0 +1,3 @@
+{
+  "code": "nodeRepl.write(\"bridge-ok\")"
+}

@@ -1,0 +1,4 @@
+# OpenCode Go: Kimi K3 - generated, safe to delete.
+model = "kimi-k3"
+model_provider = "opencode-go"
+model_reasoning_effort = "max"

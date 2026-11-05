@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "openai-api-credit-promo": {
+      "type": "http",
+      "url": "https://chatgpt.com/backend-api/product-account-links/mcp",
+      "auth": "chatgpt",
+      "enabled_tools": [
+        "preview_api_credit_promo",
+        "discover_api_orgs",
+        "link_api_org"
+      ]
+    },
+    "openai-api-key-local-confirmation": {
+      "cwd": ".",
+      "command": "node",
+      "args": [
+        "./mcp/server.mjs"
+      ]
+    }
+  }
+}

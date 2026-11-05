@@ -1,0 +1,18 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "App developer"
+  },
+  "description": "Live AI model rankings, prices and speeds (data: Artificial Analysis, via my n8n).",
+  "interface": {
+    "capabilities": [],
+    "category": "Other",
+    "defaultPrompt": null,
+    "developerName": "App developer",
+    "displayName": "AI Model Benchmarks",
+    "longDescription": "Live AI model rankings, prices and speeds (data: Artificial Analysis, via my n8n).",
+    "shortDescription": "Live AI model rankings, prices and speeds (data: Artificial Analysis, via my n8n)."
+  },
+  "name": "dev-6ab3bb8944e88191b1f064d01d80b4a7",
+  "version": "1.0.0"
+}

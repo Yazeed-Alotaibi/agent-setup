@@ -1,0 +1,8 @@
+{
+  "description": "View, annotate, and sign PDFs in a live interactive viewer. Mark up contracts, fill forms with visual feedback, stamp approvals, and place signatures — then download the annotated copy.",
+  "name": "pdf-viewer",
+  "version": "0.2.0",
+  "author": {
+    "name": "Anthropic"
+  }
+}

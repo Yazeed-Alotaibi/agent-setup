@@ -1,0 +1,4 @@
+# OpenCode Go: Qwen3.8 Max - generated, safe to delete.
+model = "qwen3.8-max"
+model_provider = "opencode-go"
+model_reasoning_effort = "low"

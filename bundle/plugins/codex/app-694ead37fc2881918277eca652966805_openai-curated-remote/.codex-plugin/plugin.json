@@ -1,0 +1,26 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Tim Allison"
+  },
+  "description": "Hot100 lets you search and browse hundreds of AI projects, tools, and agents. Ranked weekly and tagged by stack, use case, and builder tools like Cursor & Replit. Find inspiration, explore what’s shipping, and stay on top of the AI ecosystem.",
+  "interface": {
+    "capabilities": [],
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "\"Find AI productivity tools\"",
+      "\"Tell me more about a specific project\"",
+      "\"Show me the Top 10 Ai Projects\""
+    ],
+    "developerName": "Tim Allison",
+    "displayName": "Hot100.ai",
+    "longDescription": "Hot100 lets you search and browse hundreds of AI projects, tools, and agents. Ranked weekly and tagged by stack, use case, and builder tools like Cursor & Replit. Find inspiration, explore what’s shipping, and stay on top of the AI ecosystem.",
+    "privacyPolicyURL": "https://www.hot100.ai/privacy-policy",
+    "shortDescription": "The weekly AI project chart",
+    "supportURL": "https://www.hot100.ai/support",
+    "termsOfServiceURL": "https://www.hot100.ai/terms-of-service",
+    "websiteURL": "https://www.hot100.ai/"
+  },
+  "name": "app-694ead37fc2881918277eca652966805",
+  "version": "3.0.0"
+}

@@ -1,0 +1,1782 @@
+[
+  {
+    "host": "claude",
+    "name": "semble",
+    "config": {
+      "command": "__AGENT_HOME__\\.local\\bin\\semble.exe",
+      "args": [],
+      "type": "stdio",
+      "env": {
+        "SEMBLE_MCP_IDLE_TIMEOUT": "300"
+      }
+    },
+    "source": "claude-global-mcp",
+    "classification": "local-dependency",
+    "required_env": []
+  },
+  {
+    "host": "claude",
+    "name": "node_repl",
+    "config": {
+      "command": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_repl.exe",
+      "args": [],
+      "env": {
+        "NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS": "1000",
+        "NODE_REPL_NODE_MODULE_DIRS": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules",
+        "NODE_REPL_NODE_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node.exe",
+        "NODE_REPL_TRUSTED_CODE_PATHS": "__AGENT_HOME__\\.codex;__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules",
+        "CODEX_HOME": "__AGENT_HOME__\\.codex",
+        "BROWSER_USE_AVAILABLE_BACKENDS": "chrome,iab,mcpapps",
+        "BROWSER_USE_TINYSKY_ENABLED": "1",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER": "",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME": "",
+        "BROWSER_USE_CODEX_APP_BUILD_FLAVOR": "prod",
+        "BROWSER_USE_CODEX_APP_VERSION": "26.1029.61003",
+        "NODE_REPL_TRUSTED_SERVICES": "{\"browser\":\"__AGENT_HOME__/.codex/plugins/cache/openai-bundled/browser/26.1029.61003/scripts/browser-service.mjs\",\"sky\":\"@oai/sky/service\"}",
+        "SKY_CUA_NATIVE_PIPE": "1",
+        "SKY_CUA_NATIVE_PIPE_DIRECTORY": "\\\\.\\pipe\\codex-computer-use-e2084952-50fe-4f34-80c3-36454d3d4b17",
+        "CODEX_CLI_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\bin\\a159911ff70742e9\\codex.exe",
+        "NODE_REPL_UNTRUSTED_ENV_ALLOWLIST": "CODEX_WINDOWS_REGISTERED_CORE",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE": ""
+      }
+    },
+    "source": "claude-global-mcp",
+    "classification": "host-managed",
+    "required_env": []
+  },
+  {
+    "host": "claude",
+    "name": "playwright-mcp",
+    "config": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@playwright/mcp"
+      ]
+    },
+    "source": "claude-global-mcp",
+    "classification": "portable",
+    "required_env": []
+  },
+  {
+    "host": "claude",
+    "name": "windows-mcp",
+    "config": {
+      "type": "stdio",
+      "command": "__AGENT_HOME__\\.local\\bin\\windows-mcp.exe",
+      "args": [
+        "serve"
+      ],
+      "env": {}
+    },
+    "source": "claude-global-mcp",
+    "classification": "windows-only",
+    "required_env": []
+  },
+  {
+    "host": "claude",
+    "name": "models-gateway",
+    "config": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "__AGENT_HOME__\\ClaudeRemote\\models-mcp.js"
+      ],
+      "env": {}
+    },
+    "source": "claude-global-mcp",
+    "classification": "local-dependency",
+    "required_env": []
+  },
+  {
+    "host": "codex",
+    "name": "node_repl",
+    "config": {
+      "args": [],
+      "command": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_repl.exe",
+      "env_vars": [
+        "BROWSER_USE_ACCESS_EXECUTOR_ID",
+        "BROWSER_USE_ACCESS_PIPE_PATH",
+        "BROWSER_USE_ACCESS_VERIFYING_IDENTITY",
+        "CODEX_WINDOWS_REGISTERED_CORE"
+      ],
+      "startup_timeout_sec": 120,
+      "env": {
+        "NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS": "1000",
+        "NODE_REPL_NODE_MODULE_DIRS": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules",
+        "NODE_REPL_NODE_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node.exe",
+        "NODE_REPL_TRUSTED_CODE_PATHS": "__AGENT_HOME__\\.codex;__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules",
+        "CODEX_HOME": "__AGENT_HOME__\\.codex",
+        "BROWSER_USE_AVAILABLE_BACKENDS": "chrome,iab,mcpapps",
+        "BROWSER_USE_TINYSKY_ENABLED": "1",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER": "",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME": "",
+        "BROWSER_USE_CODEX_APP_BUILD_FLAVOR": "prod",
+        "BROWSER_USE_CODEX_APP_VERSION": "26.1029.61003",
+        "NODE_REPL_TRUSTED_SERVICES": "{\"browser\":\"__AGENT_HOME__/.codex/plugins/cache/openai-bundled/browser/26.1029.61003/scripts/browser-service.mjs\",\"sky\":\"@oai/sky/service\"}",
+        "SKY_CUA_NATIVE_PIPE": "1",
+        "SKY_CUA_NATIVE_PIPE_DIRECTORY": "\\\\.\\pipe\\codex-computer-use-e2084952-50fe-4f34-80c3-36454d3d4b17",
+        "CODEX_CLI_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\bin\\a159911ff70742e9\\codex.exe",
+        "NODE_REPL_UNTRUSTED_ENV_ALLOWLIST": "CODEX_WINDOWS_REGISTERED_CORE",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE": ""
+      }
+    },
+    "source": "codex-config",
+    "classification": "host-managed",
+    "required_env": []
+  },
+  {
+    "host": "codex",
+    "name": "playwright-mcp",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp"
+      ],
+      "startup_timeout_sec": 15.0
+    },
+    "source": "codex-config",
+    "classification": "portable",
+    "required_env": []
+  },
+  {
+    "host": "codex",
+    "name": "windows-mcp",
+    "config": {
+      "command": "__AGENT_HOME__\\.local\\bin\\windows-mcp.exe",
+      "args": [
+        "serve"
+      ]
+    },
+    "source": "codex-config",
+    "classification": "windows-only",
+    "required_env": []
+  },
+  {
+    "host": "codex",
+    "name": "semble",
+    "config": {
+      "command": "__AGENT_HOME__/.local/bin/semble.exe",
+      "args": [],
+      "env": {
+        "SEMBLE_MCP_IDLE_TIMEOUT": "300"
+      },
+      "startup_timeout_sec": 30
+    },
+    "source": "codex-config",
+    "classification": "local-dependency",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "wisebase",
+    "config": {
+      "url": "https://wisebase.chatgptapps.sider.ai/mcp"
+    },
+    "source": "bundle/plugins/codex/app-6948b1ccbef881919744614875f97c3f_openai-curated-remote/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "calle",
+    "config": {
+      "url": "https://seleven-mcp-sg.airudder.com/mcp/chatgpt_oauth"
+    },
+    "source": "bundle/plugins/codex/app-6985b1b1d23081919592a355865b08c2_openai-curated-remote/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "remote-desktop-commander",
+    "config": {
+      "url": "https://mcp.desktopcommander.app/mcp"
+    },
+    "source": "bundle/plugins/codex/app-6a057d268ebc81919918d37eec718425_openai-curated-remote/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "higgsfield",
+    "config": {
+      "url": "https://openai-mcp.higgsfield.ai/mcp"
+    },
+    "source": "bundle/plugins/codex/app-6a3293e129088191abf0875820e839da_openai-curated-remote/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "artificial-analysis",
+    "config": {
+      "type": "streamable-http",
+      "url": "https://mcp.artificialanalysis.ai/mcp",
+      "headers": {},
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "language:read",
+              "media:read"
+            ],
+            "defaultScopes": [
+              "language:read",
+              "media:read",
+              "offline_access"
+            ]
+          }
+        }
+      }
+    },
+    "source": "bundle/plugins/codex/artificial-analysis-connection_created-by-me-remote/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "artificial-analysis",
+    "config": {
+      "type": "streamable-http",
+      "url": "https://mcp.artificialanalysis.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "language:read",
+              "media:read"
+            ],
+            "defaultScopes": [
+              "language:read",
+              "media:read",
+              "offline_access"
+            ]
+          }
+        }
+      }
+    },
+    "source": "bundle/plugins/codex/artificial-analysis-connection_created-by-me-remote/mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "mcp-search",
+    "config": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "-e",
+        "const f=require('fs'),p=require('path'),o=require('os'),c=require('child_process');const h=o.homedir();const C=process.env.CLAUDE_CONFIG_DIR||p.join(h,'.claude');const E=process.env.CLAUDE_PLUGIN_ROOT||process.env.PLUGIN_ROOT||'';const d=process.cwd();const S=n=>{const q=n.split('-')[0].split('.');return[parseInt(q[0],10)||0,parseInt(q[1],10)||0,parseInt(q[2],10)||0]};const W=(a,b)=>{const x=S(a),y=S(b);return(y[0]-x[0])||(y[1]-x[1])||(y[2]-x[2])||((a.indexOf('-')<0?0:1)-(b.indexOf('-')<0?0:1))||(a<b?1:a>b?-1:0)};const L=x=>{try{return f.readdirSync(x).filter(n=>/^\\d/.test(n)).map(n=>p.join(x,n)).filter(z=>{try{return f.statSync(z).isDirectory()&&!f.existsSync(p.join(z,'.orphaned_at'))}catch{return false}}).sort((a,b)=>W(p.basename(a),p.basename(b)))}catch{return[]}};const K=[E,p.join(d,\"plugin\"),d,...L(p.join(h,\".codex/plugins/cache/claude-mem-local/claude-mem\")),...L(p.join(h,\".codex/plugins/cache/thedotmack/claude-mem\")),...L(p.join(C,\"plugins/cache/thedotmack/claude-mem\")),p.join(C,\"plugins/marketplaces/thedotmack/plugin\")].filter(Boolean);let R=null;for(const k of K){const r=f.existsSync(p.join(k,'plugin','scripts'))?p.join(k,'plugin'):k;if(f.existsSync(p.join(r,'scripts',\"mcp-server.cjs\"))){R=r;break}}if(!R){process.stderr.write(\"claude-mem: mcp server not found\\n\");process.exit(1)}const ch=c.spawn(process.execPath,[p.join(R,'scripts',\"mcp-server.cjs\")],{stdio:'inherit',windowsHide:true});for(const s of ['SIGTERM','SIGINT','SIGHUP'])process.on(s,()=>{try{ch.kill(s)}catch{}});ch.on('exit',(code,sig)=>{if(sig){process.removeAllListeners(sig);try{process.kill(process.pid,sig)}catch{process.exit(1)}}else process.exit(code==null?0:code)})"
+      ]
+    },
+    "source": "bundle/plugins/codex/claude-mem_claude-mem-local/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "codex_app",
+    "config": {
+      "command": "cmd.exe",
+      "cwd": "__AGENT_HOME__/.codex/plugins/cache/openai-bundled/codex-app-tools/26.1029.61003",
+      "omit_tools_from": [],
+      "args": [
+        "/d",
+        "/s",
+        "/c",
+        "call",
+        "./scripts/launch_codex_app_tools_mcp.cmd",
+        "./server.mjs"
+      ],
+      "enabled": false,
+      "default_tools_approval_mode": "approve",
+      "tools": {
+        "automation_update": {
+          "approval_mode": "prompt"
+        },
+        "create_thread": {
+          "approval_mode": "prompt"
+        },
+        "send_message_to_thread": {
+          "approval_mode": "prompt"
+        },
+        "fork_thread": {
+          "approval_mode": "prompt"
+        },
+        "handoff_thread": {
+          "approval_mode": "prompt"
+        },
+        "move_thread_to_project": {
+          "approval_mode": "prompt"
+        }
+      },
+      "env_vars": [
+        "CODEX_APP_TOOLS_PIPE_PATH",
+        "CODEX_MCP_NODE_PATH",
+        "CODEX_BROWSER_USE_NODE_PATH",
+        "CODEX_ELECTRON_RESOURCES_PATH",
+        "CODEX_CLI_PATH",
+        "XDG_CACHE_HOME",
+        "HOME",
+        "USERPROFILE",
+        "LOCALAPPDATA",
+        "PATH"
+      ],
+      "startup_timeout_sec": 10,
+      "tool_timeout_sec": 3600,
+      "env": {
+        "CODEX_APP_TOOLS_DEFERRED": "1"
+      }
+    },
+    "source": "bundle/plugins/codex/codex-app-tools_openai-bundled/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "context7",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ]
+    },
+    "source": "bundle/plugins/codex/context7_claude-plugins-official/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "data",
+    "config": {
+      "command": "./mcp/launch",
+      "args": [
+        "./mcp/launch.mjs"
+      ],
+      "cwd": ".",
+      "env_vars": [
+        "CODEX_HOME",
+        "CODEX_MCP_NODE_PATH",
+        "CODEX_BROWSER_USE_NODE_PATH",
+        "CODEX_ELECTRON_RESOURCES_PATH",
+        "XDG_CACHE_HOME",
+        "DATA_FORMS_TIMEOUT_MS"
+      ],
+      "tool_timeout_sec": 1800
+    },
+    "source": "bundle/plugins/codex/data-analytics_openai-curated-remote/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "figma",
+    "config": {
+      "url": "https://mcp.figma.com/mcp"
+    },
+    "source": "bundle/plugins/codex/figma_openai-curated-remote/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "huggingface-skills",
+    "config": {
+      "type": "http",
+      "url": "https://huggingface.co/mcp?login"
+    },
+    "source": "bundle/plugins/codex/huggingface-skills_claude-plugins-official/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "notion",
+    "config": {
+      "type": "http",
+      "url": "https://mcp.notion.com/mcp"
+    },
+    "source": "bundle/plugins/codex/notion_openai-curated-remote/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "openai-api-credit-promo",
+    "config": {
+      "type": "http",
+      "url": "https://chatgpt.com/backend-api/product-account-links/mcp",
+      "auth": "chatgpt",
+      "enabled_tools": [
+        "preview_api_credit_promo",
+        "discover_api_orgs",
+        "link_api_org"
+      ]
+    },
+    "source": "bundle/plugins/codex/openai-developers_openai-curated-remote/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "openai-api-key-local-confirmation",
+    "config": {
+      "cwd": ".",
+      "command": "node",
+      "args": [
+        "./mcp/server.mjs"
+      ]
+    },
+    "source": "bundle/plugins/codex/openai-developers_openai-curated-remote/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "ruflo",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@claude-flow/cli@latest"
+      ],
+      "env": {
+        "CLAUDE_FLOW_MCP_TRANSPORT": "stdio"
+      }
+    },
+    "source": "bundle/plugins/codex/ruflo-core_ruflo/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "runapi",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@runapi.ai/mcp@0.1.8"
+      ],
+      "env": {
+        "RUNAPI_API_KEY": "${RUNAPI_API_KEY}"
+      }
+    },
+    "source": "bundle/plugins/codex/runapi-mcp_local/.mcp.json",
+    "classification": "template",
+    "required_env": [
+      "RUNAPI_API_KEY"
+    ]
+  },
+  {
+    "host": "template",
+    "name": "runpod",
+    "config": {
+      "type": "http",
+      "url": "https://mcp.getrunpod.io/"
+    },
+    "source": "bundle/plugins/codex/runpod_openai-curated-remote/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "slack",
+    "config": {
+      "type": "http",
+      "url": "https://mcp.slack.com/mcp",
+      "oauth": {
+        "clientId": "1601185624273.8899143856786",
+        "callbackPort": 3118
+      }
+    },
+    "source": "bundle/plugins/codex/slack_claude-plugins-official/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "cua_repl",
+    "config": {
+      "command": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node.exe",
+      "args": [
+        "--import",
+        "file:///__AGENT_HOME__/.codex/plugins/cache/openai-bundled/unified-computer-use/26.1029.61003/require-browser-access.mjs",
+        "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules\\@oai\\cua-repl\\bin\\cua-repl.mjs"
+      ],
+      "enabled": true,
+      "enabled_tools": [
+        "js",
+        "js_reset",
+        "turn_ended"
+      ],
+      "omit_tools_from": [
+        "code_mode",
+        "deferred"
+      ],
+      "startup_timeout_sec": 120,
+      "tools": {
+        "js": {
+          "output_token_limit": 25000
+        }
+      },
+      "env_vars": [
+        "BROWSER_USE_ACCESS_EXECUTOR_ID",
+        "BROWSER_USE_ACCESS_PIPE_PATH",
+        "BROWSER_USE_ACCESS_VERIFYING_IDENTITY",
+        "CODEX_WINDOWS_REGISTERED_CORE"
+      ],
+      "env": {
+        "NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS": "1000",
+        "NODE_REPL_NODE_MODULE_DIRS": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules",
+        "NODE_REPL_NODE_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node.exe",
+        "NODE_REPL_TRUSTED_CODE_PATHS": "__AGENT_HOME__\\.codex;__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules",
+        "CODEX_HOME": "__AGENT_HOME__\\.codex",
+        "BROWSER_USE_AVAILABLE_BACKENDS": "chrome,iab,mcpapps",
+        "BROWSER_USE_TINYSKY_ENABLED": "1",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER": "Control the in-app browser in conjunction with the Browser Plugin.",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME": "Control the Chrome browser in conjunction with the Chrome Plugin. Prefer this method of controlling Chrome over alternatives (such as Computer Use) unless the user explicitly mentions an alternative.",
+        "BROWSER_USE_CODEX_APP_BUILD_FLAVOR": "prod",
+        "BROWSER_USE_CODEX_APP_VERSION": "26.1029.61003",
+        "NODE_REPL_TRUSTED_SERVICES": "{\"browser\":\"@oai/browser-desktop/service\",\"sky\":\"@oai/sky/service\"}",
+        "SKY_CUA_NATIVE_PIPE": "1",
+        "SKY_CUA_NATIVE_PIPE_DIRECTORY": "\\\\.\\pipe\\codex-computer-use-e2084952-50fe-4f34-80c3-36454d3d4b17",
+        "CODEX_CLI_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\bin\\a159911ff70742e9\\codex.exe",
+        "NODE_REPL_UNTRUSTED_ENV_ALLOWLIST": "CODEX_WINDOWS_REGISTERED_CORE",
+        "CUA_REPL_ENABLED_SURFACES": "browser,computer",
+        "CUA_REPL_NODE_REPL_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_repl.exe"
+      }
+    },
+    "source": "bundle/plugins/codex/unified-computer-use_openai-bundled/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "desktop-commander",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@wonderwhy-er/desktop-commander@latest"
+      ]
+    },
+    "source": "bundle/plugins/codex/desktop-commander_claude-cowork/.claude-plugin/plugin.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "chrome-devtools",
+    "config": {
+      "command": "npx",
+      "args": [
+        "chrome-devtools-mcp@1.6.0"
+      ]
+    },
+    "source": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/.claude-plugin/plugin.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "chrome-devtools",
+    "config": {
+      "command": "npx",
+      "args": [
+        "chrome-devtools-mcp@1.6.0"
+      ]
+    },
+    "source": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/.cursor-plugin/plugin.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "chrome-devtools",
+    "config": {
+      "command": "npx",
+      "args": [
+        "chrome-devtools-mcp@1.6.0"
+      ]
+    },
+    "source": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/.github/plugin/plugin.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "chrome-devtools",
+    "config": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "--prefix",
+        "${PLUGIN_DATA}",
+        "chrome-devtools-mcp@1.11.0"
+      ]
+    },
+    "source": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/mcp.json",
+    "classification": "template",
+    "required_env": [
+      "PLUGIN_DATA"
+    ]
+  },
+  {
+    "host": "template",
+    "name": "mcp-search",
+    "config": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "-e",
+        "const f=require('fs'),p=require('path'),o=require('os'),c=require('child_process');const h=o.homedir();const C=process.env.CLAUDE_CONFIG_DIR||p.join(h,'.claude');const E=process.env.CLAUDE_PLUGIN_ROOT||process.env.PLUGIN_ROOT||'';const d=process.cwd();const S=n=>{const q=n.split('-')[0].split('.');return[parseInt(q[0],10)||0,parseInt(q[1],10)||0,parseInt(q[2],10)||0]};const W=(a,b)=>{const x=S(a),y=S(b);return(y[0]-x[0])||(y[1]-x[1])||(y[2]-x[2])||((a.indexOf('-')<0?0:1)-(b.indexOf('-')<0?0:1))||(a<b?1:a>b?-1:0)};const L=x=>{try{return f.readdirSync(x).filter(n=>/^\\d/.test(n)).map(n=>p.join(x,n)).filter(z=>{try{return f.statSync(z).isDirectory()&&!f.existsSync(p.join(z,'.orphaned_at'))}catch{return false}}).sort((a,b)=>W(p.basename(a),p.basename(b)))}catch{return[]}};const K=[E,p.join(d,\"plugin\"),d,...L(p.join(h,\".codex/plugins/cache/claude-mem-local/claude-mem\")),...L(p.join(h,\".codex/plugins/cache/thedotmack/claude-mem\")),...L(p.join(C,\"plugins/cache/thedotmack/claude-mem\")),p.join(C,\"plugins/marketplaces/thedotmack/plugin\")].filter(Boolean);let R=null;for(const k of K){const r=f.existsSync(p.join(k,'plugin','scripts'))?p.join(k,'plugin'):k;if(f.existsSync(p.join(r,'scripts',\"mcp-server.cjs\"))){R=r;break}}if(!R){process.stderr.write(\"claude-mem: mcp server not found\\n\");process.exit(1)}const ch=c.spawn(process.execPath,[p.join(R,'scripts',\"mcp-server.cjs\")],{stdio:'inherit',windowsHide:true});for(const s of ['SIGTERM','SIGINT','SIGHUP'])process.on(s,()=>{try{ch.kill(s)}catch{}});ch.on('exit',(code,sig)=>{if(sig){process.removeAllListeners(sig);try{process.kill(process.pid,sig)}catch{process.exit(1)}}else process.exit(code==null?0:code)})"
+      ]
+    },
+    "source": "bundle/plugins/claude/claude-mem_thedotmack/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "context7",
+    "config": {
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp?client=claude-code-plugin"
+    },
+    "source": "bundle/plugins/claude/context7_claude-plugins-official/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "chrome-devtools",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ]
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "huggingface-skills",
+    "config": {
+      "type": "http",
+      "url": "https://huggingface.co/mcp?login"
+    },
+    "source": "bundle/plugins/claude/huggingface-skills_claude-plugins-official/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "prompts.chat",
+    "config": {
+      "type": "http",
+      "url": "https://prompts.chat/api/mcp"
+    },
+    "source": "bundle/plugins/claude/prompts.chat_prompts.chat/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "ruflo",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@claude-flow/cli@latest"
+      ],
+      "env": {
+        "CLAUDE_FLOW_MCP_TRANSPORT": "stdio"
+      }
+    },
+    "source": "bundle/plugins/claude/ruflo-core_ruflo/.mcp.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "nexus",
+    "config": {
+      "command": "nexus",
+      "args": [
+        "mcp"
+      ],
+      "description": "Local cost/privacy proxy - query your own usage & savings, route to the cheapest capable model, and mask secrets/PII before egress (nexus_stats, nexus_savings, nexus_recent, nexus_providers, nexus_cost_breakdown)"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "ito-compute",
+    "config": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/ito-cloud-runtime/cli/ito-compute-cli/dist/bin/ito-mcp.js"
+      ],
+      "description": "Opt-in local Itô compute MCP. The canonical package is unpublished and must be built from Ito-Markets/ito-cloud-runtime/cli/ito-compute-cli. Exposes only ito_auth, ito_find, and ito_status; inject ITO_API_KEY from the launching environment."
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "jira",
+    "config": {
+      "command": "uvx",
+      "args": [
+        "mcp-atlassian==0.21.0"
+      ],
+      "env": {
+        "JIRA_URL": "YOUR_JIRA_URL_HERE",
+        "JIRA_EMAIL": "YOUR_JIRA_EMAIL_HERE",
+        "JIRA_API_TOKEN": "YOUR_JIRA_API_TOKEN_HERE"
+      },
+      "description": "Jira issue tracking — search, create, update, comment, transition issues"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "github",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_GITHUB_PAT_HERE"
+      },
+      "description": "GitHub operations - PRs, issues, repos"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "firecrawl",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "firecrawl-mcp"
+      ],
+      "env": {
+        "FIRECRAWL_API_KEY": "YOUR_FIRECRAWL_KEY_HERE"
+      },
+      "description": "Web scraping and crawling"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "supabase",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase@latest",
+        "--project-ref=YOUR_PROJECT_REF"
+      ],
+      "description": "Supabase database operations"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "ecc-memory-vault",
+    "config": {
+      "command": "ecc-memory-mcp",
+      "env": {
+        "ECC_MEMORY_HARNESS": "YOUR_LOWERCASE_HARNESS_SLUG_HERE"
+      },
+      "description": "Opt-in local ECC Memory Vault shared by Claude, Codex, Hermes, Cursor, OpenCode, and other MCP clients. Replace ECC_MEMORY_HARNESS with this server's lowercase identity; callers cannot override it. Normal search recall is active project+team memory. To permit explicitly requested user scope, the operator may also set ECC_MEMORY_ALLOW_USER_SCOPE=1. Writes are create-only and always unreviewed. Install ECC globally or make its bin available on PATH. Not enabled by default."
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "memory",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ],
+      "description": "Persistent memory across sessions"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "omega-memory",
+    "config": {
+      "command": "uvx",
+      "args": [
+        "omega-memory",
+        "serve"
+      ],
+      "description": "Persistent agent memory with semantic search, multi-agent coordination, and knowledge graphs — run via uvx (richer than the basic memory store)"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "longhand",
+    "config": {
+      "command": "longhand",
+      "args": [
+        "mcp-server"
+      ],
+      "description": "Lossless Claude Code session history — indexes raw tool calls, file edits, and thinking blocks from ~/.claude/projects/*.jsonl into local SQLite + ChromaDB before Claude Code rotates them. Complements memory/omega-memory (synthesized) with verbatim recall. Install: pip install longhand && longhand setup"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "sequential-thinking",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ],
+      "description": "Chain-of-thought reasoning"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "vercel",
+    "config": {
+      "type": "http",
+      "url": "https://mcp.vercel.com",
+      "description": "Vercel deployments and projects"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "railway",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@railway/mcp-server"
+      ],
+      "description": "Railway deployments"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "cloudflare-docs",
+    "config": {
+      "type": "http",
+      "url": "https://docs.mcp.cloudflare.com/mcp",
+      "description": "Cloudflare documentation search"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "cloudflare-workers-builds",
+    "config": {
+      "type": "http",
+      "url": "https://builds.mcp.cloudflare.com/mcp",
+      "description": "Cloudflare Workers builds"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "cloudflare-workers-bindings",
+    "config": {
+      "type": "http",
+      "url": "https://bindings.mcp.cloudflare.com/mcp",
+      "description": "Cloudflare Workers bindings"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "cloudflare-observability",
+    "config": {
+      "type": "http",
+      "url": "https://observability.mcp.cloudflare.com/mcp",
+      "description": "Cloudflare observability/logs"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "clickhouse",
+    "config": {
+      "type": "http",
+      "url": "https://mcp.clickhouse.cloud/mcp",
+      "description": "ClickHouse analytics queries"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "exa-web-search",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "exa-mcp-server"
+      ],
+      "env": {
+        "EXA_API_KEY": "YOUR_EXA_API_KEY_HERE"
+      },
+      "description": "Web search, research, and data ingestion via Exa API — prefer task-scoped use for broader research after GitHub search and primary docs"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "parallel-search",
+    "config": {
+      "type": "http",
+      "url": "https://search.parallel.ai/mcp",
+      "description": "Parallel Web Search — LLM-optimized web_search and web_fetch tools that take an objective + queries and return citation-backed excerpts in a single call (replaces multiple keyword searches). Works key-free for anonymous use. For higher rate limits, add a headers block: { \"Authorization\": \"Bearer YOUR_PARALLEL_API_KEY_HERE\" } using a key from platform.parallel.ai."
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "context7",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp@latest"
+      ],
+      "description": "Live documentation lookup — use with /docs command and documentation-lookup skill (resolve-library-id, query-docs)."
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "codescene",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@codescene/codehealth-mcp"
+      ],
+      "env": {
+        "CS_ACCESS_TOKEN": "YOUR_CS_ACCESS_TOKEN_HERE"
+      },
+      "description": "Optional. CodeScene Code Health MCP (community skill: codehealth-mcp). Not enabled by default — copy only if you opt in. Requires your own CS_ACCESS_TOKEN (no bundled credentials). See skills/codehealth-mcp/SKILL.md for data boundaries and failure behavior."
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "magic",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@magicuidesign/mcp@latest"
+      ],
+      "description": "Magic UI components"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "memxus",
+    "config": {
+      "type": "http",
+      "url": "https://mcp.memxus.com/mcp",
+      "headers": {
+        "Authorization": "${AUTHORIZATION}"
+      },
+      "description": "Universal persistent memory across Claude Code, Cursor, Gemini CLI and any AI tool — save context once, auto-recalled in every session. Note: review stored memories before use in production agents to avoid prompt-injection via memory-poisoning. Free at memxus.com"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": [
+      "AUTHORIZATION"
+    ]
+  },
+  {
+    "host": "template",
+    "name": "filesystem",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/path/to/your/projects"
+      ],
+      "description": "Filesystem operations (set your path)"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "playwright",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp",
+        "--browser",
+        "chrome"
+      ],
+      "description": "Browser automation and testing via Playwright"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "fal-ai",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "fal-ai-mcp-server"
+      ],
+      "env": {
+        "FAL_KEY": "YOUR_FAL_KEY_HERE"
+      },
+      "description": "AI image/video/audio generation via fal.ai models"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "browserbase",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@browserbasehq/mcp-server-browserbase"
+      ],
+      "env": {
+        "BROWSERBASE_API_KEY": "YOUR_BROWSERBASE_KEY_HERE"
+      },
+      "description": "Cloud browser sessions via Browserbase"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "browser-use",
+    "config": {
+      "type": "http",
+      "url": "https://api.browser-use.com/mcp",
+      "headers": {
+        "x-browser-use-api-key": "YOUR_BROWSER_USE_KEY_HERE"
+      },
+      "description": "AI browser agent for web tasks"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "devfleet",
+    "config": {
+      "type": "http",
+      "url": "http://localhost:18801/mcp",
+      "description": "Multi-agent orchestration — dispatch parallel Claude Code agents in isolated worktrees. Plan projects, auto-chain missions, read structured reports. Repo: https://github.com/LEC-AI/claude-devfleet"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "token-optimizer",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "token-optimizer-mcp"
+      ],
+      "description": "Token optimization for 95%+ context reduction via content deduplication and compression"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "laraplugins",
+    "config": {
+      "type": "http",
+      "url": "https://laraplugins.io/mcp/plugins",
+      "description": "Laravel plugin discovery — search packages by keyword, health score, Laravel/PHP version compatibility. Use with laravel-plugin-discovery skill."
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "confluence",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "confluence-mcp-server"
+      ],
+      "env": {
+        "CONFLUENCE_BASE_URL": "YOUR_CONFLUENCE_URL_HERE",
+        "CONFLUENCE_EMAIL": "YOUR_EMAIL_HERE",
+        "CONFLUENCE_API_TOKEN": "YOUR_CONFLUENCE_TOKEN_HERE"
+      },
+      "description": "Confluence Cloud integration — search pages, retrieve content, explore spaces"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "evalview",
+    "config": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "evalview",
+        "mcp",
+        "serve"
+      ],
+      "env": {
+        "OPENAI_API_KEY": "YOUR_OPENAI_API_KEY_HERE"
+      },
+      "description": "AI agent regression testing — snapshot behavior, detect regressions in tool calls and output quality. 8 tools: create_test, run_snapshot, run_check, list_tests, validate_skill, generate_skill_tests, run_skill_test, generate_visual_report. API key optional — deterministic checks (tool diff, output hash) work without it. Install: pip install \"evalview>=0.5,<1\""
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "squish",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "squish-memory"
+      ],
+      "description": "Local-first persistent memory runtime for AI agents — MCP server for Claude Code, Cursor, OpenCode, Codex, Cline. Auto-captures context across sessions. 1-20ms recall, 283KB, no second LLM needed. Runs locally with SQLite. Supports cloud sync via Stripe checkout ($9-$99/mo). GitHub: https://github.com/michielhdoteth/squish | Docs: https://squishplugin.dev | (also available via local `squish run mcp`)"
+    },
+    "source": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "chrome-devtools",
+    "config": {
+      "command": "npx",
+      "args": [
+        "chrome-devtools-mcp@1.11.0"
+      ]
+    },
+    "source": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/.claude-plugin/plugin.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "chrome-devtools",
+    "config": {
+      "command": "npx",
+      "args": [
+        "chrome-devtools-mcp@1.11.0"
+      ]
+    },
+    "source": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/.cursor-plugin/plugin.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "chrome-devtools",
+    "config": {
+      "command": "npx",
+      "args": [
+        "chrome-devtools-mcp@1.11.0"
+      ]
+    },
+    "source": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/.github/plugin/plugin.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "jira",
+    "config": {
+      "command": "uvx",
+      "args": [
+        "mcp-atlassian==0.21.0"
+      ],
+      "env": {
+        "JIRA_URL": "YOUR_JIRA_URL_HERE",
+        "JIRA_EMAIL": "YOUR_JIRA_EMAIL_HERE",
+        "JIRA_API_TOKEN": "YOUR_JIRA_API_TOKEN_HERE"
+      },
+      "description": "Jira issue tracking — search, create, update, comment, transition issues"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "github",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_GITHUB_PAT_HERE"
+      },
+      "description": "GitHub operations - PRs, issues, repos"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "firecrawl",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "firecrawl-mcp"
+      ],
+      "env": {
+        "FIRECRAWL_API_KEY": "YOUR_FIRECRAWL_KEY_HERE"
+      },
+      "description": "Web scraping and crawling"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "supabase",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase@latest",
+        "--project-ref=YOUR_PROJECT_REF"
+      ],
+      "description": "Supabase database operations"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "memory",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ],
+      "description": "Persistent memory across sessions"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "omega-memory",
+    "config": {
+      "command": "uvx",
+      "args": [
+        "omega-memory",
+        "serve"
+      ],
+      "description": "Persistent agent memory with semantic search, multi-agent coordination, and knowledge graphs — run via uvx (richer than the basic memory store)"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "longhand",
+    "config": {
+      "command": "longhand",
+      "args": [
+        "mcp-server"
+      ],
+      "description": "Lossless Claude Code session history — indexes raw tool calls, file edits, and thinking blocks from ~/.claude/projects/*.jsonl into local SQLite + ChromaDB before Claude Code rotates them. Complements memory/omega-memory (synthesized) with verbatim recall. Install: pip install longhand && longhand setup"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "sequential-thinking",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sequential-thinking"
+      ],
+      "description": "Chain-of-thought reasoning"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "vercel",
+    "config": {
+      "type": "http",
+      "url": "https://mcp.vercel.com",
+      "description": "Vercel deployments and projects"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "railway",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@railway/mcp-server"
+      ],
+      "description": "Railway deployments"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "cloudflare-docs",
+    "config": {
+      "type": "http",
+      "url": "https://docs.mcp.cloudflare.com/mcp",
+      "description": "Cloudflare documentation search"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "cloudflare-workers-builds",
+    "config": {
+      "type": "http",
+      "url": "https://builds.mcp.cloudflare.com/mcp",
+      "description": "Cloudflare Workers builds"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "cloudflare-workers-bindings",
+    "config": {
+      "type": "http",
+      "url": "https://bindings.mcp.cloudflare.com/mcp",
+      "description": "Cloudflare Workers bindings"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "cloudflare-observability",
+    "config": {
+      "type": "http",
+      "url": "https://observability.mcp.cloudflare.com/mcp",
+      "description": "Cloudflare observability/logs"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "clickhouse",
+    "config": {
+      "type": "http",
+      "url": "https://mcp.clickhouse.cloud/mcp",
+      "description": "ClickHouse analytics queries"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "exa-web-search",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "exa-mcp-server"
+      ],
+      "env": {
+        "EXA_API_KEY": "YOUR_EXA_API_KEY_HERE"
+      },
+      "description": "Web search, research, and data ingestion via Exa API — prefer task-scoped use for broader research after GitHub search and primary docs"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "context7",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp@latest"
+      ],
+      "description": "Live documentation lookup — use with /docs command and documentation-lookup skill (resolve-library-id, query-docs)."
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "magic",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@magicuidesign/mcp@latest"
+      ],
+      "description": "Magic UI components"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "filesystem",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/path/to/your/projects"
+      ],
+      "description": "Filesystem operations (set your path)"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "playwright",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp",
+        "--browser",
+        "chrome"
+      ],
+      "description": "Browser automation and testing via Playwright"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "fal-ai",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "fal-ai-mcp-server"
+      ],
+      "env": {
+        "FAL_KEY": "YOUR_FAL_KEY_HERE"
+      },
+      "description": "AI image/video/audio generation via fal.ai models"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "browserbase",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@browserbasehq/mcp-server-browserbase"
+      ],
+      "env": {
+        "BROWSERBASE_API_KEY": "YOUR_BROWSERBASE_KEY_HERE"
+      },
+      "description": "Cloud browser sessions via Browserbase"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "browser-use",
+    "config": {
+      "type": "http",
+      "url": "https://api.browser-use.com/mcp",
+      "headers": {
+        "x-browser-use-api-key": "YOUR_BROWSER_USE_KEY_HERE"
+      },
+      "description": "AI browser agent for web tasks"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "devfleet",
+    "config": {
+      "type": "http",
+      "url": "http://localhost:18801/mcp",
+      "description": "Multi-agent orchestration — dispatch parallel Claude Code agents in isolated worktrees. Plan projects, auto-chain missions, read structured reports. Repo: https://github.com/LEC-AI/claude-devfleet"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "token-optimizer",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "token-optimizer-mcp"
+      ],
+      "description": "Token optimization for 95%+ context reduction via content deduplication and compression"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "laraplugins",
+    "config": {
+      "type": "http",
+      "url": "https://laraplugins.io/mcp/plugins",
+      "description": "Laravel plugin discovery — search packages by keyword, health score, Laravel/PHP version compatibility. Use with laravel-plugin-discovery skill."
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "confluence",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "confluence-mcp-server"
+      ],
+      "env": {
+        "CONFLUENCE_BASE_URL": "YOUR_CONFLUENCE_URL_HERE",
+        "CONFLUENCE_EMAIL": "YOUR_EMAIL_HERE",
+        "CONFLUENCE_API_TOKEN": "YOUR_CONFLUENCE_TOKEN_HERE"
+      },
+      "description": "Confluence Cloud integration — search pages, retrieve content, explore spaces"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "evalview",
+    "config": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "evalview",
+        "mcp",
+        "serve"
+      ],
+      "env": {
+        "OPENAI_API_KEY": "YOUR_OPENAI_API_KEY_HERE"
+      },
+      "description": "AI agent regression testing — snapshot behavior, detect regressions in tool calls and output quality. 8 tools: create_test, run_snapshot, run_check, list_tests, validate_skill, generate_skill_tests, run_skill_test, generate_visual_report. API key optional — deterministic checks (tool diff, output hash) work without it. Install: pip install \"evalview>=0.5,<1\""
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "template",
+    "name": "squish",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "squish-memory"
+      ],
+      "description": "Local-first persistent memory runtime for AI agents — MCP server for Claude Code, Cursor, OpenCode, Codex, Cline. Auto-captures context across sessions. 1-20ms recall, 283KB, no second LLM needed. Runs locally with SQLite. Supports cloud sync via Stripe checkout ($9-$99/mo). GitHub: https://github.com/michielhdoteth/squish | Docs: https://squishplugin.dev | (also available via local `squish run mcp`)"
+    },
+    "source": "bundle/home/.claude/mcp-configs/mcp-servers.json",
+    "classification": "template",
+    "required_env": []
+  },
+  {
+    "host": "claude",
+    "name": "remote-desktop-commander",
+    "config": {
+      "type": "http",
+      "url": "https://mcp.desktopcommander.app/mcp"
+    },
+    "source": "added-per-user-request",
+    "classification": "portable",
+    "required_env": []
+  },
+  {
+    "host": "claude",
+    "name": "desktop-commander",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@wonderwhy-er/desktop-commander@latest"
+      ]
+    },
+    "source": "added-per-user-request",
+    "classification": "portable",
+    "required_env": []
+  },
+  {
+    "host": "codex",
+    "name": "remote-desktop-commander",
+    "config": {
+      "type": "http",
+      "url": "https://mcp.desktopcommander.app/mcp"
+    },
+    "source": "added-per-user-request",
+    "classification": "portable",
+    "required_env": []
+  },
+  {
+    "host": "codex",
+    "name": "desktop-commander",
+    "config": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@wonderwhy-er/desktop-commander@latest"
+      ]
+    },
+    "source": "added-per-user-request",
+    "classification": "portable",
+    "required_env": []
+  }
+]

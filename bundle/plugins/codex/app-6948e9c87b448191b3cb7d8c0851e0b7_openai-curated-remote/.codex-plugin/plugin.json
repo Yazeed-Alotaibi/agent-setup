@@ -1,0 +1,25 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Goodnotes Limited"
+  },
+  "description": "Turn AI insights into documents.\nInstantly convert ChatGPT conversations into editable Goodnotes files. Whether you’ve got text, flowcharts, or images, move your ideas from the chat to the page to refine, annotate, and share.",
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Based on our conversation, turn our discussion into a campaign mindmap",
+      "based on the chat, start a project proposal in a Text Document",
+      "summarize the above into a diagram"
+    ],
+    "developerName": "Goodnotes Limited",
+    "displayName": "Goodnotes",
+    "longDescription": "Turn AI insights into documents.\nInstantly convert ChatGPT conversations into editable Goodnotes files. Whether you’ve got text, flowcharts, or images, move your ideas from the chat to the page to refine, annotate, and share.",
+    "privacyPolicyURL": "https://www.goodnotes.com/privacy-policy",
+    "shortDescription": "Turn AI insights into document",
+    "termsOfServiceURL": "https://www.goodnotes.com/terms-and-conditions",
+    "websiteURL": "https://www.goodnotes.com"
+  },
+  "name": "app-6948e9c87b448191b3cb7d8c0851e0b7",
+  "version": "1.0.0"
+}

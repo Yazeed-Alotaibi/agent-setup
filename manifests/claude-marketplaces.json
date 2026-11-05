@@ -1,0 +1,82 @@
+{
+  "claude-plugins-official": {
+    "source": {
+      "source": "github",
+      "repo": "anthropics/claude-plugins-official"
+    },
+    "installLocation": "__AGENT_HOME__\\.claude\\plugins\\marketplaces\\claude-plugins-official",
+    "lastUpdated": "2026-11-05T06:37:25.435Z"
+  },
+  "ruflo": {
+    "source": {
+      "source": "github",
+      "repo": "ruvnet/ruflo"
+    },
+    "installLocation": "__AGENT_HOME__\\.claude\\plugins\\marketplaces\\ruflo",
+    "lastUpdated": "2026-08-03T17:10:49.533Z"
+  },
+  "ecc": {
+    "source": {
+      "source": "github",
+      "repo": "affaan-m/everything-claude-code"
+    },
+    "installLocation": "__AGENT_HOME__\\.claude\\plugins\\marketplaces\\ecc",
+    "lastUpdated": "2026-08-03T17:18:59.273Z"
+  },
+  "claude-code-workflows": {
+    "source": {
+      "source": "github",
+      "repo": "wshobson/agents"
+    },
+    "installLocation": "__AGENT_HOME__\\.claude\\plugins\\marketplaces\\claude-code-workflows",
+    "lastUpdated": "2026-08-03T17:20:19.761Z"
+  },
+  "agent-browser": {
+    "source": {
+      "source": "github",
+      "repo": "vercel-labs/agent-browser"
+    },
+    "installLocation": "__AGENT_HOME__\\.claude\\plugins\\marketplaces\\agent-browser",
+    "lastUpdated": "2026-08-03T17:28:12.675Z"
+  },
+  "prompts.chat": {
+    "source": {
+      "source": "github",
+      "repo": "f/prompts.chat"
+    },
+    "installLocation": "__AGENT_HOME__\\.claude\\plugins\\marketplaces\\prompts.chat",
+    "lastUpdated": "2026-08-03T17:31:09.557Z"
+  },
+  "claude-hud": {
+    "source": {
+      "source": "github",
+      "repo": "jarrodwatts/claude-hud"
+    },
+    "installLocation": "__AGENT_HOME__\\.claude\\plugins\\marketplaces\\claude-hud",
+    "lastUpdated": "2026-08-03T17:34:42.173Z"
+  },
+  "openai-codex": {
+    "source": {
+      "source": "github",
+      "repo": "openai/codex-plugin-cc"
+    },
+    "installLocation": "__AGENT_HOME__\\.claude\\plugins\\marketplaces\\openai-codex",
+    "lastUpdated": "2026-08-05T14:38:06.138Z"
+  },
+  "diagram-design": {
+    "source": {
+      "source": "github",
+      "repo": "cathrynlavery/diagram-design"
+    },
+    "installLocation": "__AGENT_HOME__\\.claude\\plugins\\marketplaces\\diagram-design",
+    "lastUpdated": "2026-08-20T09:21:05.255Z"
+  },
+  "thedotmack": {
+    "source": {
+      "source": "github",
+      "repo": "thedotmack/claude-mem"
+    },
+    "installLocation": "__AGENT_HOME__\\.claude\\plugins\\marketplaces\\thedotmack",
+    "lastUpdated": "2026-08-20T07:58:24.146Z"
+  }
+}

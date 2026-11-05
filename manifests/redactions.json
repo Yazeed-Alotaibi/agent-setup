@@ -1,0 +1,1943 @@
+[
+  {
+    "path": "bundle/home/.claude/skills/ecc/clickhouse-io/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/django-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/django-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/django-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/django-tdd/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/django-tdd/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/django-verification/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/docker-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/mysql-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/nutrient-document-processing/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/scientific-db-pubmed-database/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/scientific-db-uspto-database/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/springboot-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/skills/ecc/x-api/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/agents/code-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/commands/kotlin-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/commands/kotlin-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/commands/kotlin-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/commands/rust-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/commands/rust-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/commands/rust-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/rules/ecc/angular/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/rules/ecc/csharp/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/rules/ecc/dart/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/rules/ecc/fsharp/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/rules/ecc/java/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/rules/ecc/kotlin/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.claude/rules/ecc/python/security.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.claude/rules/ecc/typescript/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/csharp/claude-api/README.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/go/managed-agents/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/go/managed-agents/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/go/managed-agents/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/go/managed-agents/README.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/go/managed-agents/README.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/php/claude-api/README.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/ruby/managed-agents/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/ruby/managed-agents/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/ruby/managed-agents/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/ruby/managed-agents/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/ruby/managed-agents/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.codex/skills/claude-api/shared/managed-agents-self-hosted-sandboxes.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.codex/agents/code-reviewer.toml",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.codex/tools/jev-ultrafast/.env.example",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.codex/tools/jev-ultrafast/.env.example",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/clickhouse-io/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/django-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/django-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/django-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/django-tdd/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/django-tdd/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/django-verification/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/docker-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/mysql-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/nutrient-document-processing/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/scientific-db-pubmed-database/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/scientific-db-uspto-database/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/springboot-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/ecc/x-api/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/home/.agents/skills/source-command-kotlin-test/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.agents/skills/source-command-kotlin-test/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.agents/skills/source-command-kotlin-test/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/home/.orca/agent-hooks/grok-owners/owner-b6c2f32e-004a-47cb-9f1f-4863867357ef.json",
+    "kind": "sensitive-field",
+    "field": "token"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/docs/superpowers/plans/2026-05-06-lift-drill-into-evals.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/docs/superpowers/plans/2026-05-06-lift-drill-into-evals.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/docs/superpowers/plans/2026-05-06-lift-drill-into-evals.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/docs/superpowers/plans/2026-05-06-lift-drill-into-evals.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/docs/superpowers/plans/2026-05-06-lift-drill-into-evals.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/huggingface-skills_claude-plugins-official/skills/huggingface-community-evals/examples/.env.example",
+    "kind": "token-pattern",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/huggingface-skills_claude-plugins-official/skills/train-sentence-transformers/references/hf_jobs_execution.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.agents/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.agents/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.agents/skills/x-api/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.cursor/rules/python-security.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.cursor/rules/typescript-security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/agents/code-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/docs/security-guide.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/docs/security-guide.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/skills/django-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/skills/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/skills/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/skills/django-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/skills/django-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/skills/docker-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/skills/springboot-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/steering/typescript-security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/steering/typescript-security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.opencode/instructions/INSTRUCTIONS.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.opencode/prompts/agents/code-reviewer.txt",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.opencode/prompts/agents/security-reviewer.txt",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.opencode/prompts/agents/security-reviewer.txt",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/agents/code-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/commands/kotlin-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/commands/kotlin-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/commands/kotlin-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/commands/rust-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/commands/rust-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/commands/rust-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ATLAS-CLOUD-GUIDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/es/agents/code-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/es/rules/python/security.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/es/rules/typescript/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/es/skills/django-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/es/skills/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/es/skills/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/es/skills/docker-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/es/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/es/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/es/skills/springboot-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/examples/project-guidelines-template.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/agents/code-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/agents/security-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/agents/security-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/agents/security-reviewer.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/commands/kotlin-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/commands/kotlin-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/commands/kotlin-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/commands/rust-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/commands/rust-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/commands/rust-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/examples/django-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/examples/django-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/examples/go-microservice-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/examples/go-microservice-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/examples/go-microservice-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/examples/rust-api-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/examples/rust-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/rules/angular/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/rules/csharp/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/rules/dart/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/rules/fsharp/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/rules/java/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/rules/kotlin/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/rules/python/security.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/rules/typescript/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/clickhouse-io/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/django-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/django-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/django-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/django-tdd/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/django-tdd/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/django-verification/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/nutrient-document-processing/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/project-guidelines-example/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/scientific-db-pubmed-database/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/scientific-db-uspto-database/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ja-JP/skills/x-api/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ko-KR/agents/code-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ko-KR/examples/django-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ko-KR/examples/django-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ko-KR/examples/go-microservice-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ko-KR/examples/go-microservice-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ko-KR/examples/go-microservice-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ko-KR/examples/rust-api-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ko-KR/examples/rust-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ko-KR/skills/clickhouse-io/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ko-KR/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/ko-KR/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/pt-BR/examples/django-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/pt-BR/examples/django-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/pt-BR/examples/go-microservice-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/pt-BR/examples/go-microservice-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/pt-BR/examples/go-microservice-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/pt-BR/examples/rust-api-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/pt-BR/examples/rust-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/releases/2.0.0-rc.1/ito-prediction-market-skill-pack.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/tr/agents/code-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/tr/rules/python/security.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/tr/rules/typescript/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/tr/skills/django-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/tr/skills/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/tr/skills/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/tr/skills/docker-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/tr/skills/quarkus-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/tr/skills/quarkus-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/tr/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/tr/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/tr/skills/springboot-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/agents/code-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/commands/kotlin-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/commands/kotlin-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/commands/kotlin-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/commands/rust-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/commands/rust-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/commands/rust-test.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/examples/django-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/examples/django-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/examples/go-microservice-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/examples/go-microservice-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/examples/go-microservice-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/examples/rust-api-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/examples/rust-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/rules/csharp/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/rules/java/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/rules/kotlin/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/rules/python/security.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/rules/typescript/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/clickhouse-io/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/django-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/django-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/django-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/django-tdd/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/django-tdd/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/django-verification/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/docker-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/nutrient-document-processing/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/springboot-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-CN/skills/x-api/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-TW/agents/code-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-TW/agents/security-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-TW/agents/security-reviewer.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-TW/agents/security-reviewer.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-TW/rules/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-TW/skills/clickhouse-io/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-TW/skills/project-guidelines-example/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-TW/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/zh-TW/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/examples/django-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/examples/django-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/examples/go-microservice-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/examples/go-microservice-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/examples/go-microservice-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/examples/rails-app-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/examples/rails-app-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/examples/rust-api-CLAUDE.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/examples/rust-api-CLAUDE.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/mcp-configs/mcp-servers.json",
+    "kind": "sensitive-field",
+    "field": "Authorization"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/rules/angular/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/rules/csharp/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/rules/dart/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/rules/fsharp/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/rules/java/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/rules/kotlin/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/rules/python/security.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/rules/typescript/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/clickhouse-io/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/django-celery/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/django-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/django-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/django-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/django-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/django-tdd/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/django-tdd/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/django-verification/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/docker-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/fastapi-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/fastapi-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/fastapi-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/fastapi-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/fastapi-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/frontend-a11y/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/kotlin-exposed-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/kubernetes-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/laravel-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/laravel-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/laravel-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/mysql-patterns/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/nutrient-document-processing/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/scientific-db-pubmed-database/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/scientific-db-uspto-database/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/security-review/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/springboot-security/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/x-api/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/tests/hooks/governance-capture.test.js",
+    "kind": "token-pattern",
+    "count": 2
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/tests/hooks/pre-bash-commit-quality.test.js",
+    "kind": "token-pattern",
+    "count": 4
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/tests/lib/mcp-inventory.test.js",
+    "kind": "token-pattern",
+    "count": 5
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/evals/README.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/README.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/docs/configuration.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/docs/tool-reference.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/src/tools/performance.ts",
+    "kind": "token-pattern",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-graph-intelligence_ruflo/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "cookie"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-graph-intelligence_ruflo/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "cookie"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-graph-intelligence_ruflo/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "@octokit/auth-token"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-graph-intelligence_ruflo/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "cookie"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-graph-intelligence_ruflo/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "js-cookie"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-graph-intelligence_ruflo/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "cookies"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/evals/README.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/README.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/api-scaffolding_local/skills/fastapi-templates/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/app-69f271663a288191ac98f46bed7cb032_openai-curated-remote/skills/tavily-best-practices/references/integrations.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/app-69f271663a288191ac98f46bed7cb032_openai-curated-remote/skills/tavily-best-practices/references/integrations.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/app-69f271663a288191ac98f46bed7cb032_openai-curated-remote/skills/tavily-best-practices/references/integrations.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/app-69f271663a288191ac98f46bed7cb032_openai-curated-remote/skills/tavily-best-practices/references/sdk.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/app-69f271663a288191ac98f46bed7cb032_openai-curated-remote/skills/tavily-best-practices/references/sdk.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/app-69f271663a288191ac98f46bed7cb032_openai-curated-remote/skills/tavily-best-practices/references/sdk.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/app-69f271663a288191ac98f46bed7cb032_openai-curated-remote/skills/tavily-best-practices/references/sdk.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/app-69f271663a288191ac98f46bed7cb032_openai-curated-remote/skills/tavily-best-practices/references/sdk.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/app-69f271663a288191ac98f46bed7cb032_openai-curated-remote/skills/tavily-best-practices/references/sdk.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/app-69f271663a288191ac98f46bed7cb032_openai-curated-remote/skills/tavily-best-practices/references/sdk.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/app-6a3293e129088191abf0875820e839da_openai-curated-remote/skills/website-builder/references/security.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/backend-development_local/skills/api-design-principles/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/backend-development_local/skills/api-design-principles/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/backend-development_local/skills/api-design-principles/references/graphql-schema-design.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/blockchain-web3_local/skills/web3-testing/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/brightdata-plugin_claude-cowork/skills/agent-onboarding/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/brightdata-plugin_claude-cowork/skills/proxy/references/code-templates.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/brightdata-plugin_claude-cowork/skills/proxy/references/code-templates.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/brightdata-plugin_claude-cowork/skills/proxy/references/code-templates.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/brightdata-plugin_claude-cowork/skills/scraper-builder/references/concurrency-guide.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/brightdata-plugin_claude-cowork/skills/scraper-builder/references/pagination-patterns.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/brightdata-plugin_claude-cowork/skills/scraper-builder/references/site-analysis-guide.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/brightdata-plugin_claude-cowork/skills/scraper-builder/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/brightdata-plugin_claude-cowork/skills/scraper-builder/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/brightdata-plugin_claude-cowork/skills/scraper-builder/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/brightdata-plugin_claude-cowork/skills/scraper-builder/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/docs/tool-reference.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "cookie"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/README.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/src/tools/performance.ts",
+    "kind": "token-pattern",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/code-documentation_local/commands/doc-generate.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/code-documentation_local/commands/doc-generate.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/cowork-plugin-management_claude-cowork/skills/cowork-plugin-customizer/examples/customized-mcp.json",
+    "kind": "sensitive-field",
+    "field": "Authorization"
+  },
+  {
+    "path": "bundle/plugins/codex/data-analytics_openai-curated-remote/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "cookie"
+  },
+  {
+    "path": "bundle/plugins/codex/data-analytics_openai-curated-remote/templates/data-app/base/tests/data-app-schedule-prompt.test.mjs",
+    "kind": "token-pattern",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/deployment-validation_local/commands/config-validate.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/deployment-validation_local/commands/config-validate.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/developer-essentials_local/skills/auth-implementation-patterns/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/developer-essentials_local/skills/auth-implementation-patterns/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/developer-essentials_local/skills/e2e-testing-patterns/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/developer-essentials_local/skills/e2e-testing-patterns/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/developer-essentials_local/skills/e2e-testing-patterns/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/developer-essentials_local/skills/monorepo-management/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/documentation-generation_local/commands/doc-generate.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/documentation-generation_local/commands/doc-generate.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/google-drive_claude-cowork/skills/google-drive-api/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/huggingface-skills_claude-plugins-official/skills/huggingface-community-evals/examples/.env.example",
+    "kind": "token-pattern",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/huggingface-skills_claude-plugins-official/skills/train-sentence-transformers/references/hf_jobs_execution.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/javascript-testing-patterns/references/advanced-testing-patterns.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/javascript-testing-patterns/references/advanced-testing-patterns.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/javascript-testing-patterns/references/advanced-testing-patterns.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/javascript-testing-patterns/references/advanced-testing-patterns.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/javascript-testing-patterns/references/advanced-testing-patterns.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/javascript-testing-patterns/references/advanced-testing-patterns.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/javascript-testing-patterns/references/advanced-testing-patterns.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/javascript-testing-patterns/references/advanced-testing-patterns.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/nodejs-backend-patterns/references/advanced-patterns.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/nodejs-backend-patterns/references/advanced-patterns.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/nodejs-backend-patterns/references/advanced-patterns.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/nodejs-backend-patterns/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/nodejs-backend-patterns/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/typescript-advanced-types/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/javascript-typescript_local/skills/typescript-advanced-types/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/kubernetes-operations_local/skills/k8s-manifest-generator/references/details.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/llm-application-dev_local/skills/embedding-strategies/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/llm-application-dev_local/skills/similarity-search-patterns/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/observability-monitoring_local/commands/monitor-setup.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/openai-developers_openai-curated-remote/tests/openai-platform-api-key.test.mjs",
+    "kind": "token-pattern",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/openai-developers_openai-curated-remote/tests/setup.test.mjs",
+    "kind": "token-pattern",
+    "count": 2
+  },
+  {
+    "path": "bundle/plugins/codex/payment-processing_local/skills/stripe-integration/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/payment-processing_local/skills/stripe-integration/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/postiz_claude-cowork/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/postiz_claude-cowork/skills/plugin_019XQ3kYMHjpnY1RcxCZttGb/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/postiz_claude-cowork/skills/plugin_019XQ3kYMHjpnY1RcxCZttGb/skills/postiz/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/postiz_claude-cowork/skills/postiz/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/python-development_local/skills/python-anti-patterns/SKILL.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/python-development_local/skills/python-configuration/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/python-development_local/skills/python-configuration/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/python-development_local/skills/python-configuration/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/python-development_local/skills/python-configuration/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/python-development_local/skills/python-configuration/SKILL.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/python-development_local/skills/python-packaging/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/python-development_local/skills/python-packaging/references/details.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/python-development_local/skills/python-testing-patterns/references/advanced-patterns.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/ruflo-graph-intelligence_ruflo/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "cookie"
+  },
+  {
+    "path": "bundle/plugins/codex/ruflo-graph-intelligence_ruflo/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "cookie"
+  },
+  {
+    "path": "bundle/plugins/codex/ruflo-graph-intelligence_ruflo/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "@octokit/auth-token"
+  },
+  {
+    "path": "bundle/plugins/codex/ruflo-graph-intelligence_ruflo/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "cookie"
+  },
+  {
+    "path": "bundle/plugins/codex/ruflo-graph-intelligence_ruflo/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "js-cookie"
+  },
+  {
+    "path": "bundle/plugins/codex/ruflo-graph-intelligence_ruflo/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "cookies"
+  },
+  {
+    "path": "bundle/plugins/codex/runpod_openai-curated-remote/skills/companion-clis/reference/aws.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/runpod_openai-curated-remote/skills/runpod/golden-paths/03-whisper-endpoint/variant-a-hub.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/runpod_openai-curated-remote/skills/runpod/golden-paths/03-whisper-endpoint/variant-b-flash.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/runpod_openai-curated-remote/skills/runpod/golden-paths/11-public-endpoints.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/runpod_openai-curated-remote/skills/runpod-usage/reference/getting-started.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/security-compliance_local/commands/compliance-check.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/security-scanning_local/commands/security-sast.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/security-scanning_local/commands/security-sast.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/security-scanning_local/skills/security-requirement-extraction/references/details.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/sites_openai-curated-remote/skills/sites/templates/vinext-starter/package-lock.json",
+    "kind": "sensitive-field",
+    "field": "cookie"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_claude-plugins-official/docs/superpowers/plans/2026-05-06-lift-drill-into-evals.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_claude-plugins-official/docs/superpowers/plans/2026-05-06-lift-drill-into-evals.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_claude-plugins-official/docs/superpowers/plans/2026-05-06-lift-drill-into-evals.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_claude-plugins-official/docs/superpowers/plans/2026-05-06-lift-drill-into-evals.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_claude-plugins-official/docs/superpowers/plans/2026-05-06-lift-drill-into-evals.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_claude-plugins-official/docs/testing.md",
+    "kind": "unquoted-credential-assignment"
+  },
+  {
+    "path": "bundle/plugins/codex/team-collaboration_local/commands/issue.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/team-collaboration_local/commands/issue.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/ui-design_claude-code-workflows/skills/react-native-design/references/navigation-patterns.md",
+    "kind": "credential-assignment",
+    "count": 1
+  },
+  {
+    "path": "bundle/plugins/codex/ui-design_local/skills/react-native-design/references/navigation-patterns.md",
+    "kind": "credential-assignment",
+    "count": 1
+  }
+]

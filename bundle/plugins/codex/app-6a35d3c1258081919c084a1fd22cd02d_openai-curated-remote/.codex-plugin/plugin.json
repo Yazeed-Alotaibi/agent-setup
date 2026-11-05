@@ -1,0 +1,23 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Adobe"
+  },
+  "description": "Create, edit, search, and publish pages and content fragments in Adobe Experience Manager — simply by describing what you need. Instead of navigating the user interface, write what to do in plain language: update a hero banner, find pages about a campaign, or schedule content for launch. All changes respect your AEM permissions. Work faster, reduce repetitive tasks, and stay focused on what matters most — your content.",
+  "interface": {
+    "capabilities": [],
+    "category": "Business & Operations",
+    "defaultPrompt": null,
+    "developerName": "Adobe",
+    "displayName": "Adobe Experience Manager",
+    "logo": "./assets/logo.png",
+    "logoDark": "./assets/logo-dark.png",
+    "longDescription": "Create, edit, search, and publish pages and content fragments in Adobe Experience Manager — simply by describing what you need. Instead of navigating the user interface, write what to do in plain language: update a hero banner, find pages about a campaign, or schedule content for launch. All changes respect your AEM permissions. Work faster, reduce repetitive tasks, and stay focused on what matters most — your content.",
+    "privacyPolicyURL": "https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/compliance/data-privacy/aem-readiness",
+    "shortDescription": "Manage your AEM Content",
+    "termsOfServiceURL": "https://www.adobe.com/legal/terms/enterprise-licensing/ec-product-terms.html",
+    "websiteURL": "https://business.adobe.com/products/experience-manager"
+  },
+  "name": "app-6a35d3c1258081919c084a1fd22cd02d",
+  "version": "1.0.0"
+}

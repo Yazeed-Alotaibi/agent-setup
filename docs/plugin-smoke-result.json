@@ -1,0 +1,14 @@
+[
+  {
+    "id": "agent-teams@claude-code-workflows",
+    "host": "codex",
+    "installed_id": "agent-teams@agent-kit-codex-claude-code-workflows",
+    "status": "Installed via host CLI"
+  },
+  {
+    "id": "superpowers@claude-plugins-official",
+    "host": "claude",
+    "installed_id": "superpowers@agent-kit-claude-claude-plugins-official",
+    "status": "Installed via host CLI"
+  }
+]

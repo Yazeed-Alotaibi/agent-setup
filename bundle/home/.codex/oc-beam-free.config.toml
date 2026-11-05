@@ -1,0 +1,4 @@
+# OpenCode Go: Beam Free - generated, safe to delete.
+model = "beam-free"
+model_provider = "opencode-go"
+model_reasoning_effort = "low"

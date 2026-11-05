@@ -1,0 +1,54 @@
+{
+  "mcpServers": {
+    "cua_repl": {
+      "command": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node.exe",
+      "args": [
+        "--import",
+        "file:///__AGENT_HOME__/.codex/plugins/cache/openai-bundled/unified-computer-use/26.1029.61003/require-browser-access.mjs",
+        "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules\\@oai\\cua-repl\\bin\\cua-repl.mjs"
+      ],
+      "enabled": true,
+      "enabled_tools": [
+        "js",
+        "js_reset",
+        "turn_ended"
+      ],
+      "omit_tools_from": [
+        "code_mode",
+        "deferred"
+      ],
+      "startup_timeout_sec": 120,
+      "tools": {
+        "js": {
+          "output_token_limit": 25000
+        }
+      },
+      "env_vars": [
+        "BROWSER_USE_ACCESS_EXECUTOR_ID",
+        "BROWSER_USE_ACCESS_PIPE_PATH",
+        "BROWSER_USE_ACCESS_VERIFYING_IDENTITY",
+        "CODEX_WINDOWS_REGISTERED_CORE"
+      ],
+      "env": {
+        "NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS": "1000",
+        "NODE_REPL_NODE_MODULE_DIRS": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules",
+        "NODE_REPL_NODE_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node.exe",
+        "NODE_REPL_TRUSTED_CODE_PATHS": "__AGENT_HOME__\\.codex;__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules",
+        "CODEX_HOME": "__AGENT_HOME__\\.codex",
+        "BROWSER_USE_AVAILABLE_BACKENDS": "chrome,iab,mcpapps",
+        "BROWSER_USE_TINYSKY_ENABLED": "1",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER": "Control the in-app browser in conjunction with the Browser Plugin.",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME": "Control the Chrome browser in conjunction with the Chrome Plugin. Prefer this method of controlling Chrome over alternatives (such as Computer Use) unless the user explicitly mentions an alternative.",
+        "BROWSER_USE_CODEX_APP_BUILD_FLAVOR": "prod",
+        "BROWSER_USE_CODEX_APP_VERSION": "26.1029.61003",
+        "NODE_REPL_TRUSTED_SERVICES": "{\"browser\":\"@oai/browser-desktop/service\",\"sky\":\"@oai/sky/service\"}",
+        "SKY_CUA_NATIVE_PIPE": "1",
+        "SKY_CUA_NATIVE_PIPE_DIRECTORY": "\\\\.\\pipe\\codex-computer-use-e2084952-50fe-4f34-80c3-36454d3d4b17",
+        "CODEX_CLI_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\bin\\a159911ff70742e9\\codex.exe",
+        "NODE_REPL_UNTRUSTED_ENV_ALLOWLIST": "CODEX_WINDOWS_REGISTERED_CORE",
+        "CUA_REPL_ENABLED_SURFACES": "browser,computer",
+        "CUA_REPL_NODE_REPL_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_repl.exe"
+      }
+    }
+  }
+}

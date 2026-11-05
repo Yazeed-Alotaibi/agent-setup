@@ -1,0 +1,46 @@
+[
+  {
+    "server": "node_repl",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "bridge is not defined"
+        }
+      ],
+      "isError": true,
+      "_meta": {
+        "codex/nodeReplExecutionDurationMs": 0,
+        "codex/telemetry": {
+          "error_code": "reference_error"
+        }
+      }
+    }
+  },
+  {
+    "server": "playwright-mcp",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "### Result\nNo open tabs. Navigate to a URL to create one.\n### Ran Playwright code\n```js\nawait page.close()\n```"
+        }
+      ]
+    }
+  },
+  {
+    "server": "semble",
+    "result": {
+      "content": [
+        {
+          "text": "{\"query\": \"initialize MCP server and call tool through standard input\", \"results\": [{\"file_path\": \"chatgpt_mcp_bridge.py\", \"start_line\": 70, \"end_line\": 76, \"score\": 0.021952670544685356, \"content\": \"initialized = request(1, 'initialize', {'protocolVersion': '2024-11-05',\\n                'capabilities': {'roots': {'listChanged': False}},\"}]}",
+          "type": "text"
+        }
+      ],
+      "isError": false,
+      "structuredContent": {
+        "result": "{\"query\": \"initialize MCP server and call tool through standard input\", \"results\": [{\"file_path\": \"chatgpt_mcp_bridge.py\", \"start_line\": 70, \"end_line\": 76, \"score\": 0.021952670544685356, \"content\": \"initialized = request(1, 'initialize', {'protocolVersion': '2024-11-05',\\n                'capabilities': {'roots': {'listChanged': False}},\"}]}"
+      }
+    }
+  }
+]

@@ -1,0 +1,28 @@
+model = "bonsai2-heretic-27b"
+model_provider = "bonsai-local"
+model_catalog_json = '__AGENT_HOME__\.local\share\bonsai2\codex\models.json'
+model_context_window = 131072
+model_auto_compact_token_limit = 112000
+model_reasoning_effort = "medium"
+web_search = "disabled"
+
+[model_providers.bonsai-local]
+name = "Bonsai Heretic Local"
+base_url = "http://127.0.0.1:8081/v1"
+wire_api = "responses"
+requires_openai_auth = false
+supports_websockets = false
+request_max_retries = 0
+stream_max_retries = 0
+stream_idle_timeout_ms = 120000
+[features]
+enable_request_compression = false
+apps = true
+multi_agent = true
+tool_suggest = true
+
+[mcp_servers.node_repl]
+enabled = true
+
+[mcp_servers.playwright-mcp]
+enabled = true

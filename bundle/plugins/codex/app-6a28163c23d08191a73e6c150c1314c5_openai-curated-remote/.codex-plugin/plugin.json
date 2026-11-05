@@ -1,0 +1,23 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Wowsql Technologies Private Limited"
+  },
+  "description": "WoWSQL lets users manage their PostgreSQL database-as-a-service projects directly from ChatGPT. Users can list and inspect projects, browse database tables, execute SQL queries and statements, search platform documentation, read full doc pages, and list file storage buckets — all within their authenticated WoWSQL workspace.",
+  "interface": {
+    "capabilities": [],
+    "category": "Developer Tools",
+    "defaultPrompt": null,
+    "developerName": "Wowsql Technologies Private Limited",
+    "displayName": "WoWSQL",
+    "logo": "./assets/logo.png",
+    "longDescription": "WoWSQL lets users manage their PostgreSQL database-as-a-service projects directly from ChatGPT. Users can list and inspect projects, browse database tables, execute SQL queries and statements, search platform documentation, read full doc pages, and list file storage buckets — all within their authenticated WoWSQL workspace.",
+    "privacyPolicyURL": "https://wowsql.com/privacy",
+    "shortDescription": "Manage PostgreSQL databases",
+    "supportURL": "https://wowsql.com/contact",
+    "termsOfServiceURL": "https://wowsql.com/terms",
+    "websiteURL": "https://wowsql.com"
+  },
+  "name": "app-6a28163c23d08191a73e6c150c1314c5",
+  "version": "1.0.0"
+}

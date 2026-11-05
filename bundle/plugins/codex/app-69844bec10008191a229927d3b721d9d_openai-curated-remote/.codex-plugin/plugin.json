@@ -1,0 +1,26 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Almosafer"
+  },
+  "description": "Finding your perfect journey has never been easier with the Almosafer ChatGPT app. Explore tailored flight and stay options with real-time prices, high-quality photos, and detailed ratings all in one place. Spotted something you love? Effortlessly finalise your booking with instant confirmation on Almosafer. \n\nElevate your travel planning with the Almosafer ChatGPT app. Simply ask Almosafer to find the best flights and hotels from over 450 airlines and 1.5 million hotels, compare real guest reviews, and browse live pricing all in one chat. Whether you need a flexible flight or a hotel with free cancellation, you can go from \"searching\" to \"booked\" with instant confirmation on Almosafer and the security of 24/7 customer support. \n\nAdd the Almosafer app to ChatGPT and book your next trip today.",
+  "interface": {
+    "capabilities": [],
+    "category": "Travel",
+    "defaultPrompt": [
+      "Find me a flight from Riyadh to London on July 3-10 that leaves before 10am",
+      "Plan a 4-day trip to AlUla with a luxury hotel from May 3-6 this year",
+      "خطط لرحلة لمدة 4 أيام إلى العُلا في فندق فاخر من 3 إلى 6 مايو من هذا العام"
+    ],
+    "developerName": "Almosafer",
+    "displayName": "Almosafer.com",
+    "longDescription": "Finding your perfect journey has never been easier with the Almosafer ChatGPT app. Explore tailored flight and stay options with real-time prices, high-quality photos, and detailed ratings all in one place. Spotted something you love? Effortlessly finalise your booking with instant confirmation on Almosafer. \n\nElevate your travel planning with the Almosafer ChatGPT app. Simply ask Almosafer to find the best flights and hotels from over 450 airlines and 1.5 million hotels, compare real guest reviews, and browse live pricing all in one chat. Whether you need a flexible flight or a hotel with free cancellation, you can go from \"searching\" to \"booked\" with instant confirmation on Almosafer and the security of 24/7 customer support. \n\nAdd the Almosafer app to ChatGPT and book your next trip today.",
+    "privacyPolicyURL": "https://chatgpt.almosafer.com/privacy-policy",
+    "shortDescription": "Find flights, hotels and more",
+    "supportURL": "https://www.almosafer.com/en/contact-us",
+    "termsOfServiceURL": "https://www.almosafer.com/en/terms-and-conditions",
+    "websiteURL": "https://www.almosafer.com/en"
+  },
+  "name": "app-69844bec10008191a229927d3b721d9d",
+  "version": "3.0.0"
+}

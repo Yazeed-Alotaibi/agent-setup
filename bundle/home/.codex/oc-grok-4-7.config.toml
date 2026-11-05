@@ -1,0 +1,4 @@
+# OpenCode Go: Grok 4.7 - generated, safe to delete.
+model = "grok-4.7"
+model_provider = "opencode-go"
+model_reasoning_effort = "low"

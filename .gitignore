@@ -1,0 +1,21 @@
+# Local authentication and generated state
+.env
+.env.*
+!.env.example
+!.env.template
+**/auth.json
+**/.credentials.json
+**/credentials.json
+**/tokens.json
+**/cookies.*
+**/*.pem
+**/*.pfx
+**/*.p12
+**/node_modules/
+**/.venv/
+**/__pycache__/
+**/*.pyc
+.runtime/
+.test-home/
+.agent-kit/
+*.log

@@ -1,0 +1,4 @@
+# OpenCode Go: Hy4 preview - generated, safe to delete.
+model = "hy4-preview"
+model_provider = "opencode-go"
+model_reasoning_effort = "high"

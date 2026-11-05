@@ -1,0 +1,4 @@
+# OpenCode Go: DeepSeek V4 Pro (New) - generated, safe to delete.
+model = "deepseek-v4-pro"
+model_provider = "opencode-go"
+model_reasoning_effort = "high"

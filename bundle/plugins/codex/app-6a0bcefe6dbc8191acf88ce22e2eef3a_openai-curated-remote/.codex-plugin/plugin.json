@@ -1,0 +1,26 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Talarion, Inc."
+  },
+  "description": "Talarion keeps AI current. Frontier models don't know about recent events, and web search can't answer questions LLMs don't know to ask. Talarion proactively tells your AI what it's missing before it starts researching to prevent critical omissions and judgement errors. Install the MCP to make sure your AI assistant knows what it would otherwise be missing.",
+  "interface": {
+    "capabilities": [],
+    "category": "Education & Research",
+    "defaultPrompt": [
+      "What's changed in FDA drug-approval pathways?",
+      "I'm looking into mid-market real estate opportunities in the UAE — what should I know?",
+      "Map out the competitive landscape for AI data-center infrastructure."
+    ],
+    "developerName": "Talarion, Inc.",
+    "displayName": "Acumen by Talarion",
+    "longDescription": "Talarion keeps AI current. Frontier models don't know about recent events, and web search can't answer questions LLMs don't know to ask. Talarion proactively tells your AI what it's missing before it starts researching to prevent critical omissions and judgement errors. Install the MCP to make sure your AI assistant knows what it would otherwise be missing.",
+    "privacyPolicyURL": "https://talarion.com/privacy",
+    "shortDescription": "Keep your AI up to date.",
+    "supportURL": "https://talarion.com/contact",
+    "termsOfServiceURL": "https://talarion.com/terms",
+    "websiteURL": "https://talarion.com"
+  },
+  "name": "app-6a0bcefe6dbc8191acf88ce22e2eef3a",
+  "version": "3.0.0"
+}

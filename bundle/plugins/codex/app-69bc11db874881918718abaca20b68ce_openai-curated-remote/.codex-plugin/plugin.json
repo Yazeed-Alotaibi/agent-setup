@@ -1,0 +1,22 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Interactive Brokers"
+  },
+  "description": "Connect your Interactive Brokers account to ChatGPT and manage your portfolio through natural language. \nAsk about positions, balances, P&L, allocations, and open orders, or request real-time quotes and historical market data. \nYou can also prompt ChatGPT to draft trade instructions — for example, \"Buy 100 shares of AAPL at a limit of $200\" — which are sent to your IBKR account for your review and approval. \nChatGPT never submits orders directly to the market. Any trading symbols displayed or discussed are for illustrative purposes only and are not intended to portray recommendations.\nMember SIPC.",
+  "interface": {
+    "capabilities": [],
+    "category": "Finance",
+    "defaultPrompt": null,
+    "developerName": "Interactive Brokers",
+    "displayName": "Interactive Brokers (IBKR)",
+    "longDescription": "Connect your Interactive Brokers account to ChatGPT and manage your portfolio through natural language. \nAsk about positions, balances, P&L, allocations, and open orders, or request real-time quotes and historical market data. \nYou can also prompt ChatGPT to draft trade instructions — for example, \"Buy 100 shares of AAPL at a limit of $200\" — which are sent to your IBKR account for your review and approval. \nChatGPT never submits orders directly to the market. Any trading symbols displayed or discussed are for illustrative purposes only and are not intended to portray recommendations.\nMember SIPC.",
+    "privacyPolicyURL": "https://gdcdyn.interactivebrokers.com/Universal/servlet/Registration_v2.formSampleView?formdb=2192",
+    "shortDescription": "Analyze global markets",
+    "supportURL": "https://www.interactivebrokers.com/support",
+    "termsOfServiceURL": "https://www.interactivebrokers.com/en/accounts/forms-and-disclosures-client-agreements.php",
+    "websiteURL": "https://www.interactivebrokers.com"
+  },
+  "name": "app-69bc11db874881918718abaca20b68ce",
+  "version": "6.0.0"
+}

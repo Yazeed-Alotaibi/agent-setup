@@ -1,0 +1,2790 @@
+[
+  {
+    "path": "bundle/home/.claude/skills/graphify/.graphify_version",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/subagent-driven-development/scripts/review-package",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/subagent-driven-development/scripts/sdd-workspace",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/subagent-driven-development/scripts/task-brief",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/.bucket-f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/.last-complete-round",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/mce/mc.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/microsoft/wml-2010.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/microsoft/wml-2012.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/microsoft/wml-2018.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/docx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/mce/mc.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/microsoft/wml-2010.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/microsoft/wml-2012.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/microsoft/wml-2018.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/pptx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/web-artifacts-builder/scripts/shadcn-components.tar.gz",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/mce/mc.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/microsoft/wml-2010.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/microsoft/wml-2012.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/microsoft/wml-2018.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/synced/f5096262-1374-4d3a-9399-e8f6c0c061be_c6b469e9-85c5-4e37-8488-9cca03b39d6f/xlsx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.claude/skills/writing-skills/graphviz-conventions.dot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/skills/.system/.codex-system-skills.marker",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/skills/.system/openai-docs/scripts/resolve-latest-model-info",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/skills/graphify/.graphify_version",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/skills/last30days/.skillignore",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/skills/last30days/assets/claude-code-rap.mp3",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/skills/last30days/assets/dog-original.jpeg",
+    "reason": "larger-than-3MiB-reinstall-dependency"
+  },
+  {
+    "path": "bundle/home/.codex/skills/subagent-driven-development/scripts/review-package",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/skills/subagent-driven-development/scripts/sdd-workspace",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/skills/subagent-driven-development/scripts/task-brief",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/skills/web-artifacts-builder/scripts/shadcn-components.tar.gz",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/skills/writing-skills/graphviz-conventions.dot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/tools/chatgpt-mcp-bridge/claude-skills-export.b64",
+    "reason": "larger-than-3MiB-reinstall-dependency"
+  },
+  {
+    "path": "bundle/home/.codex/tools/jev-ultrafast/.ruff_cache/0.16.8/11108910700617562959",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/tools/jev-ultrafast/.ruff_cache/0.16.8/14357765834485082723",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/tools/jev-ultrafast/.ruff_cache/0.16.8/14609677209978895981",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/tools/jev-ultrafast/.ruff_cache/0.16.8/18023769581080732923",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/tools/jev-ultrafast/.ruff_cache/CACHEDIR.TAG",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.codex/tools/jev-ultrafast/docs/demo.mp4",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.agents/skills/graphify/.graphify_version",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.agents/skills/subagent-driven-development/scripts/review-package",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.agents/skills/subagent-driven-development/scripts/sdd-workspace",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.agents/skills/subagent-driven-development/scripts/task-brief",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/home/.agents/skills/writing-skills/graphviz-conventions.dot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/.in_use/34956",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/.in_use/35164",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/.in_use/38252",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/.in_use/67488",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/.in_use/72696",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/.in_use/75884",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/.in_use/80040",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/hooks/session-start",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/skills/executing-plans/scripts/task-done",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/skills/executing-plans/scripts/task-start",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/skills/subagent-driven-development/scripts/review-package",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/skills/subagent-driven-development/scripts/sdd-workspace",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/skills/subagent-driven-development/scripts/task-brief",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/superpowers_claude-plugins-official/skills/writing-skills/graphviz-conventions.dot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/frontend-design_claude-plugins-official/.in_use/34956",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/frontend-design_claude-plugins-official/.in_use/35164",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/frontend-design_claude-plugins-official/.in_use/38252",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/frontend-design_claude-plugins-official/.in_use/67488",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/frontend-design_claude-plugins-official/.in_use/72696",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/frontend-design_claude-plugins-official/.in_use/75884",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/frontend-design_claude-plugins-official/.in_use/80040",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-md-management_claude-plugins-official/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-md-management_claude-plugins-official/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/huggingface-skills_claude-plugins-official/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/huggingface-skills_claude-plugins-official/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.github/CODEOWNERS",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.gitleaksignore",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.in_use/34956",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.in_use/35164",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.in_use/38252",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.in_use/67488",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.in_use/72696",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.in_use/75884",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.in_use/80040",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/auto-format.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/code-review-on-write.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/console-log-check.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/doc-file-warning.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/extract-patterns.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/git-push-review.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/python-lint-on-edit.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/quality-gate.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/rust-check-on-edit.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/security-check-on-create.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/session-summary.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/tdd-reminder.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.kiro/hooks/typecheck-on-edit.kiro.hook",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.npmignore",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.opencode/.npmignore",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.prettierrc",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/.tool-versions",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/assets/images/longform/01-header.png",
+    "reason": "larger-than-3MiB-reinstall-dependency"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/assets/images/shortform/07-tmux-video.mp4",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/releases/2.1.0/assets/ecc-plan-canvas-demo.mp4",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/docs/releases/2.1.0/assets/ecc-plan-canvas-demo.webm",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/scaffolds/cursor/rules/ecc-agent-data-home.mdc",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/scripts/codex-git-hooks/pre-commit",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/scripts/codex-git-hooks/pre-push",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/skills/ios-icon-gen/scripts/generate_icons.swift",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ecc_ecc/VERSION",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/unit-testing_claude-code-workflows/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/unit-testing_claude-code-workflows/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-orchestration_claude-code-workflows/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-orchestration_claude-code-workflows/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-teams_claude-code-workflows/.in_use/34956",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-teams_claude-code-workflows/.in_use/35164",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-teams_claude-code-workflows/.in_use/38252",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-teams_claude-code-workflows/.in_use/67488",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-teams_claude-code-workflows/.in_use/72696",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-teams_claude-code-workflows/.in_use/75884",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-teams_claude-code-workflows/.in_use/80040",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/.husky/pre-commit",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/.node-version",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/.prettierrc",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docker/Dockerfile.build",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/cdp-mode/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/changelog/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/commands/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/configuration/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/dashboard/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/debugging/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/diffing/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/engines/chrome/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/engines/lightpanda/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/eve/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/files/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/init-scripts/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/installation/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/ios/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/native-mode/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/network/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/next/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/plugins/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/profiler/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/providers/agentcore/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/providers/browser-use/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/providers/browserbase/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/providers/browserless/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/providers/kernel/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/proxy/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/quick-start/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/react/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/recording/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/security/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/selectors/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/skills/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/snapshots/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/streaming/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/docs/src/app/webgpu/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/agent-browser_agent-browser/examples/eve/.vercelignore",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/prompts.chat_prompts.chat/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/prompts.chat_prompts.chat/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/.editorconfig",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/.github/CODEOWNERS",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/.in_use/34956",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/.in_use/35164",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/.in_use/38252",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/.in_use/67488",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/.in_use/72696",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/.in_use/75884",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/.in_use/80040",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/auth.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/auth.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/claude-config-dir.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/claude-config-dir.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/config-reader.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/config-reader.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/config.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/config.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/constants.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/constants.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/context-cache.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/context-cache.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/cost.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/cost.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/debug.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/debug.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/effort.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/effort.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/external-usage.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/external-usage.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/extra-cmd.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/extra-cmd.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/git.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/git.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/i18n/en.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/i18n/en.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/i18n/index.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/i18n/index.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/i18n/types.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/i18n/types.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/i18n/zh-Hans.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/i18n/zh-Hans.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/i18n/zh-Hant.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/i18n/zh-Hant.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/index.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/index.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/jj.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/jj.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/memory.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/memory.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/model-source.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/model-source.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/agents-line.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/agents-line.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/colors.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/colors.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/first-line-order.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/first-line-order.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/format-reset-time.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/format-reset-time.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/index.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/index.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/added-dirs.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/added-dirs.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/advisor.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/advisor.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/compactions.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/compactions.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/cost.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/cost.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/environment.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/environment.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/identity.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/identity.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/index.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/index.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/label-align.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/label-align.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/memory.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/memory.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/project.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/project.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/prompt-cache.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/prompt-cache.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/session-time.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/session-time.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/session-tokens.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/session-tokens.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/usage.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/lines/usage.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/model-display.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/model-display.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/project-path.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/project-path.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/session-line.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/session-line.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/skills-mcp-line.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/skills-mcp-line.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/todos-line.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/todos-line.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/tools-line.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/tools-line.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/vcs-status.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/vcs-status.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/width.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/render/width.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/speed-tracker.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/speed-tracker.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/stdin.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/stdin.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/transcript.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/transcript.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/types.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/types.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/utils/format.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/utils/format.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/utils/hyperlinks.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/utils/hyperlinks.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/utils/sanitize.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/utils/sanitize.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/utils/terminal.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/utils/terminal.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/utils/truncate.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/utils/truncate.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/version.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-hud_claude-hud/dist/version.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/.gitallowed",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/.gitmodules",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/.nvmrc",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/.prettierignore",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/src/third_party/lighthouse-devtools-mcp-bundle.js",
+    "reason": "larger-than-3MiB-reinstall-dependency"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/src/third_party/LIGHTHOUSE_MCP_BUNDLE_THIRD_PARTY_NOTICES",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/fixtures/example.heapsnapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/fixtures/heap-1.heapsnapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/fixtures/heap-2.heapsnapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/fixtures/heap-3.heapsnapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/formatters/CommentFormatter.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/formatters/ConsoleFormatter.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/formatters/CssFormatter.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/formatters/HeapSnapshotFormatter.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/formatters/IssueFormatter.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/formatters/NetworkFormatter.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/formatters/snapshotFormatter.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/index.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/McpContext.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/McpResponse.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/third_party_notices.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/tools/comments.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/tools/console.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/tools/lighthouse.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/tools/pages.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/tools/performance.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/tools/slim/tools.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/trace-processing/fixtures/basic-trace.json.gz",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/trace-processing/fixtures/web-dev-with-commit.json.gz",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/chrome-devtools-mcp_claude-plugins-official/tests/trace-processing/parse.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/context7_claude-plugins-official/.in_use/34956",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/context7_claude-plugins-official/.in_use/35164",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/context7_claude-plugins-official/.in_use/38252",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/context7_claude-plugins-official/.in_use/67488",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/context7_claude-plugins-official/.in_use/72696",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/context7_claude-plugins-official/.in_use/75884",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/context7_claude-plugins-official/.in_use/80040",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/skill-creator_claude-plugins-official/.in_use/34956",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/skill-creator_claude-plugins-official/.in_use/35164",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/skill-creator_claude-plugins-official/.in_use/38252",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/skill-creator_claude-plugins-official/.in_use/67488",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/skill-creator_claude-plugins-official/.in_use/72696",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/skill-creator_claude-plugins-official/.in_use/75884",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/skill-creator_claude-plugins-official/.in_use/80040",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-core_ruflo/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-core_ruflo/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-swarm_ruflo/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-swarm_ruflo/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-rag-memory_ruflo/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-rag-memory_ruflo/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-federation_ruflo/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-federation_ruflo/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-graph-intelligence_ruflo/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/ruflo-graph-intelligence_ruflo/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/diagram-design_diagram-design/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/diagram-design_diagram-design/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/diagram-design_diagram-design/scripts/fixtures/sample-adversarial.mmd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/diagram-design_diagram-design/scripts/fixtures/sample-architecture.drawio",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/diagram-design_diagram-design/scripts/fixtures/sample-flowchart.mmd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/mattpocock-skills_claude-plugins-official/.in_use/44508",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/mattpocock-skills_claude-plugins-official/.in_use/59728",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-mem_thedotmack/.in_use/34956",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-mem_thedotmack/.in_use/35164",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-mem_thedotmack/.in_use/38252",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-mem_thedotmack/.in_use/67488",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-mem_thedotmack/.in_use/72696",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-mem_thedotmack/.in_use/75884",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/claude/claude-mem_thedotmack/.in_use/80040",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/adobe-for-creativity_claude-cowork/skills/.gitkeep",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/.husky/pre-commit",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/.node-version",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/.prettierrc",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docker/Dockerfile.build",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/cdp-mode/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/changelog/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/commands/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/configuration/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/dashboard/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/debugging/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/diffing/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/engines/chrome/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/engines/lightpanda/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/eve/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/files/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/init-scripts/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/installation/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/ios/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/native-mode/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/network/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/next/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/plugins/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/profiler/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/providers/agentcore/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/providers/browser-use/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/providers/browserbase/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/providers/browserless/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/providers/kernel/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/providers/remote-agent-browser/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/proxy/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/quick-start/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/react/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/recording/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/security/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/selectors/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/skills/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/snapshots/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/streaming/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/docs/src/app/webgpu/page.mdx",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/agent-browser_agent-browser/examples/eve/.vercelignore",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/brightdata-plugin_claude-cowork/skills/proxy/assets/brightdata_proxy_ca.crt",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/browser_openai-bundled/scripts/browser-accessibility.wasm.br",
+    "reason": "larger-than-3MiB-reinstall-dependency"
+  },
+  {
+    "path": "bundle/plugins/codex/browser_openai-bundled/scripts/chromium-browser-diagnostics.d.mts",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/browser_openai-bundled/scripts/zxing_reader.wasm",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/.nvmrc",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/.prettierignore",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/src/third_party/lighthouse-devtools-mcp-bundle.js",
+    "reason": "larger-than-3MiB-reinstall-dependency"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/src/third_party/LIGHTHOUSE_MCP_BUNDLE_THIRD_PARTY_NOTICES",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/fixtures/example.heapsnapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/fixtures/heap-1.heapsnapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/fixtures/heap-2.heapsnapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/fixtures/heap-3.heapsnapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/formatters/ConsoleFormatter.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/formatters/HeapSnapshotFormatter.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/formatters/IssueFormatter.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/formatters/NetworkFormatter.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/formatters/snapshotFormatter.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/index.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/McpContext.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/McpResponse.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/third_party_notices.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/tools/console.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/tools/lighthouse.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/tools/memory.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/tools/network.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/tools/pages.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/tools/performance.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/tools/slim/tools.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/trace-processing/fixtures/basic-trace.json.gz",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/trace-processing/fixtures/web-dev-with-commit.json.gz",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome-devtools-mcp_claude-plugins-official/tests/trace-processing/parse.test.js.snapshot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome_openai-bundled/scripts/browser-accessibility.wasm.br",
+    "reason": "larger-than-3MiB-reinstall-dependency"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome_openai-bundled/scripts/chromium-browser-diagnostics.d.mts",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/chrome_openai-bundled/scripts/zxing_reader.wasm",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/.editorconfig",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/.github/CODEOWNERS",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/auth.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/auth.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/claude-config-dir.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/claude-config-dir.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/config-reader.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/config-reader.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/config.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/config.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/constants.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/constants.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/context-cache.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/context-cache.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/cost.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/cost.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/debug.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/debug.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/effort.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/effort.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/external-usage.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/external-usage.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/extra-cmd.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/extra-cmd.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/git.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/git.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/i18n/en.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/i18n/en.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/i18n/index.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/i18n/index.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/i18n/types.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/i18n/types.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/i18n/zh-Hans.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/i18n/zh-Hans.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/i18n/zh-Hant.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/i18n/zh-Hant.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/index.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/index.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/jj.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/jj.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/memory.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/memory.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/model-source.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/model-source.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/agents-line.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/agents-line.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/colors.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/colors.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/first-line-order.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/first-line-order.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/format-reset-time.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/format-reset-time.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/index.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/index.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/added-dirs.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/added-dirs.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/advisor.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/advisor.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/compactions.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/compactions.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/cost.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/cost.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/environment.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/environment.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/identity.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/identity.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/index.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/index.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/label-align.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/label-align.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/memory.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/memory.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/project.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/project.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/prompt-cache.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/prompt-cache.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/session-time.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/session-time.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/session-tokens.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/session-tokens.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/usage.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/lines/usage.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/model-display.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/model-display.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/project-path.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/project-path.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/session-line.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/session-line.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/skills-mcp-line.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/skills-mcp-line.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/todos-line.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/todos-line.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/tools-line.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/tools-line.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/vcs-status.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/vcs-status.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/width.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/render/width.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/speed-tracker.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/speed-tracker.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/stdin.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/stdin.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/transcript.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/transcript.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/types.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/types.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/utils/format.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/utils/format.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/utils/hyperlinks.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/utils/hyperlinks.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/utils/sanitize.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/utils/sanitize.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/utils/terminal.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/utils/terminal.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/utils/truncate.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/utils/truncate.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/version.d.ts.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/claude-hud_claude-hud/dist/version.js.map",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/codex-app-tools_openai-bundled/scripts/launch_codex_app_tools_mcp",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/data-analytics_openai-curated-remote/mcp/launch",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/data-analytics_openai-curated-remote/scripts/prebuilt/licenses/react-remove-scroll-bar-2.3.8.LICENSE",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/data-analytics_openai-curated-remote/scripts/prebuilt/licenses/victory-vendor-37.3.6.LICENSE",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/diagram-design_diagram-design/.github/CODEOWNERS",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/diagram-design_diagram-design/scripts/fixtures/sample-adversarial.excalidraw",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/diagram-design_diagram-design/scripts/fixtures/sample-adversarial.mmd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/diagram-design_diagram-design/scripts/fixtures/sample-architecture.drawio",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/diagram-design_diagram-design/scripts/fixtures/sample-flowchart.mmd",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/diagram-design_diagram-design/scripts/fixtures/sample-whiteboard.excalidraw",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/dotnet-contribution_local/skills/dotnet-backend-patterns/assets/repository-template.cs",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/dotnet-contribution_local/skills/dotnet-backend-patterns/assets/service-template.cs",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/google-drive_openai-curated-remote/OWNERS",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/google-drive_openai-curated-remote/skills/google-docs/host/docs-stdin-receiver.pl",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/google-drive_openai-curated-remote/skills/google-slides/host/slides-stdin-receiver.pl",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/kubernetes-operations_local/skills/helm-chart-scaffolding/assets/Chart.yaml.template",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/kubernetes-operations_local/skills/helm-chart-scaffolding/assets/values.yaml.template",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/nvidia_openai-curated-remote/skills/nvidia-skill-finder/skill.oms.sig",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/openai-templates_openai-curated-remote/skills/artifact-template-simple-dark-mode/assets/reference.pptx",
+    "reason": "larger-than-3MiB-reinstall-dependency"
+  },
+  {
+    "path": "bundle/plugins/codex/openai-templates_openai-curated-remote/skills/artifact-template-team-alignment/assets/reference.pptx",
+    "reason": "larger-than-3MiB-reinstall-dependency"
+  },
+  {
+    "path": "bundle/plugins/codex/pages_openai-curated-remote/OWNERS",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/plugin-eval_local/src/plugin_eval/py.typed",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/product-design_openai-curated-remote/.npmignore",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/protect-mcp_local/test/fixtures/test-policy.cedar",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/public-equity-investing_openai-curated-remote/skills/dcf-model-builder/scripts/build_banker_formula_workbook_runtime",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/public-equity-investing_openai-curated-remote/skills/three-statement-model-builder/scripts/build_banker_formula_workbook_runtime",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/review-agent-governance_local/policies/review-agent-governance.cedar",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/review-agent-governance_local/policies/review-agent-governance.cedarschema",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/sites_openai-curated-remote/OWNERS",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/sites_openai-curated-remote/skills/sites/templates/vinext-starter/lib/connector-contract.mts",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/sites_openai-curated-remote/skills/sites/templates/vinext-starter/lib/connector-errors.mts",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/sites_openai-curated-remote/skills/sites/templates/vinext-starter/scripts/vite/sites-vite-plugin.LICENSE",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/slack_claude-plugins-official/.github/CODEOWNERS",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_claude-plugins-official/hooks/session-start",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_claude-plugins-official/skills/subagent-driven-development/scripts/review-package",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_claude-plugins-official/skills/subagent-driven-development/scripts/sdd-workspace",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_claude-plugins-official/skills/subagent-driven-development/scripts/task-brief",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_claude-plugins-official/skills/writing-skills/graphviz-conventions.dot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_openai-curated-remote/skills/executing-plans/scripts/task-done",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_openai-curated-remote/skills/executing-plans/scripts/task-start",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_openai-curated-remote/skills/subagent-driven-development/scripts/review-package",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_openai-curated-remote/skills/subagent-driven-development/scripts/sdd-workspace",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_openai-curated-remote/skills/subagent-driven-development/scripts/task-brief",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/superpowers_openai-curated-remote/skills/writing-skills/references/graphviz-conventions.dot",
+    "reason": "non-source-extension"
+  },
+  {
+    "path": "bundle/plugins/codex/zapier_claude-cowork/rules/zapier-lifecycle.mdc",
+    "reason": "non-source-extension"
+  }
+]

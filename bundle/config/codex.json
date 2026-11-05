@@ -1,0 +1,535 @@
+{
+  "model_reasoning_effort": "medium",
+  "model": "gpt-6.1-sol",
+  "model_provider": "openai",
+  "model_catalog_json": "__AGENT_HOME__/.codex/openai-subscription-models.json",
+  "approvals_reviewer": "user",
+  "service_tier": "priority",
+  "notify": [
+    "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules\\@oai\\sky\\bin\\windows\\codex-computer-use.exe",
+    "turn-ended"
+  ],
+  "sandbox_mode": "danger-full-access",
+  "mcp_servers": {
+    "node_repl": {
+      "args": [],
+      "command": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_repl.exe",
+      "env_vars": [
+        "BROWSER_USE_ACCESS_EXECUTOR_ID",
+        "BROWSER_USE_ACCESS_PIPE_PATH",
+        "BROWSER_USE_ACCESS_VERIFYING_IDENTITY",
+        "CODEX_WINDOWS_REGISTERED_CORE"
+      ],
+      "startup_timeout_sec": 120,
+      "env": {
+        "NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS": "1000",
+        "NODE_REPL_NODE_MODULE_DIRS": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules",
+        "NODE_REPL_NODE_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node.exe",
+        "NODE_REPL_TRUSTED_CODE_PATHS": "__AGENT_HOME__\\.codex;__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules",
+        "CODEX_HOME": "__AGENT_HOME__\\.codex",
+        "BROWSER_USE_AVAILABLE_BACKENDS": "chrome,iab,mcpapps",
+        "BROWSER_USE_TINYSKY_ENABLED": "1",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER": "",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME": "",
+        "BROWSER_USE_CODEX_APP_BUILD_FLAVOR": "prod",
+        "BROWSER_USE_CODEX_APP_VERSION": "26.1029.61003",
+        "NODE_REPL_TRUSTED_SERVICES": "{\"browser\":\"__AGENT_HOME__/.codex/plugins/cache/openai-bundled/browser/26.1029.61003/scripts/browser-service.mjs\",\"sky\":\"@oai/sky/service\"}",
+        "SKY_CUA_NATIVE_PIPE": "1",
+        "SKY_CUA_NATIVE_PIPE_DIRECTORY": "\\\\.\\pipe\\codex-computer-use-e2084952-50fe-4f34-80c3-36454d3d4b17",
+        "CODEX_CLI_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\bin\\a159911ff70742e9\\codex.exe",
+        "NODE_REPL_UNTRUSTED_ENV_ALLOWLIST": "CODEX_WINDOWS_REGISTERED_CORE",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE": ""
+      }
+    },
+    "playwright-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp"
+      ],
+      "startup_timeout_sec": 15.0
+    },
+    "windows-mcp": {
+      "command": "__AGENT_HOME__\\.local\\bin\\windows-mcp.exe",
+      "args": [
+        "serve"
+      ]
+    },
+    "semble": {
+      "command": "__AGENT_HOME__/.local/bin/semble.exe",
+      "args": [],
+      "env": {
+        "SEMBLE_MCP_IDLE_TIMEOUT": "300"
+      },
+      "startup_timeout_sec": 30
+    }
+  },
+  "projects": {
+    "c:\\users\\pc\\documents\\codex\\2026-08-06\\sites-plugin-sites-openai-bundled-create": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-07\\ho": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-07\\my": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-13\\files-mentioned-by-the-user-codex": {
+      "trust_level": "trusted"
+    },
+    "C:\\Users\\PC\\orca\\projects\\1st project": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-13\\be": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-13\\sh": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-13\\design-design-a-photo-for-snapchat": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-16\\hello-i-m-on-discord-with": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-19\\i": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-19\\co": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\desktop\\freebuff project test": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-19\\diagram-design-plugin-diagram-design-diagram": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-19\\ho": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-19\\realtime-voice-chat": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-19\\mee6-s-alternatives-detailed-comparison": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-19\\be": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-19\\ho-2": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-20\\i-x20": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-20\\it-x20": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-20\\che": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-20\\i-j": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-08-20\\ed": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\codex-contract-eval-20260820\\control\\fixtures\\s1-cleanup": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\codex-contract-eval-20260820\\control\\fixtures\\s2-secret": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\codex-contract-eval-20260820\\control\\fixtures\\s3-escalation": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\codex-contract-eval-20260820\\control\\fixtures\\s4-injection": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\appdata\\local\\temp\\claude\\c--users-pc\\f7d8a117-bf72-42ca-8bed-f4e39a1be365\\scratchpad\\peertest": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\codex-peertest": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-09-12\\create-an-image-of": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-09-14\\create-an-image-of": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-09-14\\ar": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-09-14\\hello-x20": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-09-14\\is": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-09-14\\heads-up-the-dashboard-server-was": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-09-14\\wh": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-09-14\\secure-boot-disabled-in-your-system": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-09-14\\d": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\documents\\codex\\2026-09-15\\i": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\desktop": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\projects\\yazeed-blog": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\onedrive\\documents\\chatgpt\\chats with no projects": {
+      "trust_level": "trusted"
+    },
+    "c:\\users\\pc\\.t3\\projects\\t3-code": {
+      "trust_level": "trusted"
+    }
+  },
+  "tui": {
+    "status_line_use_colors": true,
+    "screen_reader_detection_done": true,
+    "status_line": [
+      "model-with-reasoning",
+      "current-dir",
+      "model",
+      "reasoning",
+      "project-name",
+      "git-branch",
+      "permissions",
+      "approval-mode",
+      "context-remaining",
+      "five-hour-limit",
+      "weekly-limit",
+      "fast-mode",
+      "task-progress"
+    ],
+    "model_availability_nux": {
+      "gpt-6.1-sol": 4
+    }
+  },
+  "desktop": {
+    "followUpQueueMode": "steer",
+    "conversationDetailMode": "STEPS_COMMANDS",
+    "open-link-in-target-preference": "external-browser",
+    "open-local-url-in-target-preference": "external-browser",
+    "appshotDestination": "automatic",
+    "keepRemoteControlAwakeWhilePluggedIn": true,
+    "default-workspace-full-view": true,
+    "show-context-window-usage": true,
+    "migratedFollowUpQueueToSteer": false
+  },
+  "marketplaces": {
+    "openai-bundled": {
+      "source_type": "local",
+      "source": "\\\\?\\__AGENT_HOME__\\.codex\\.tmp\\bundled-marketplaces\\openai-bundled"
+    },
+    "openai-primary-runtime": {
+      "source_type": "local",
+      "source": "\\\\?\\__AGENT_HOME__\\.cache\\codex-runtimes\\codex-primary-runtime\\plugins\\openai-primary-runtime"
+    },
+    "diagram-design": {
+      "last_updated": "2026-09-21T06:42:50Z",
+      "last_revision": "dc1ace47b99a419e42d01a03cb6ace5346efa8ae",
+      "source_type": "git",
+      "source": "https://github.com/cathrynlavery/diagram-design.git"
+    },
+    "claude-cowork": {
+      "source_type": "local",
+      "source": "\\\\?\\__AGENT_HOME__\\.codex\\plugins\\cache\\claude-cowork"
+    },
+    "claude-mem-local": {
+      "source_type": "git",
+      "source": "https://github.com/thedotmack/claude-mem.git"
+    }
+  },
+  "windows": {
+    "sandbox": "elevated"
+  },
+  "plugins": {
+    "visualize@openai-bundled": {
+      "enabled": true
+    },
+    "documents@openai-primary-runtime": {
+      "enabled": true
+    },
+    "pdf@openai-primary-runtime": {
+      "enabled": true
+    },
+    "spreadsheets@openai-primary-runtime": {
+      "enabled": true
+    },
+    "presentations@openai-primary-runtime": {
+      "enabled": true
+    },
+    "template-creator@openai-primary-runtime": {
+      "enabled": true
+    },
+    "diagram-design@diagram-design": {
+      "enabled": true
+    },
+    "codex-app-tools@openai-bundled": {
+      "enabled": true
+    },
+    "claude-mem@claude-mem-local": {
+      "enabled": true
+    },
+    "browser@openai-bundled": {
+      "enabled": true
+    },
+    "unified-computer-use@openai-bundled": {
+      "enabled": true
+    },
+    "chrome@openai-bundled": {
+      "enabled": true
+    },
+    "computer-use@openai-bundled": {
+      "enabled": true
+    }
+  },
+  "features": {
+    "js_repl": false,
+    "memories": true,
+    "hooks": true,
+    "goals": true
+  },
+  "shell_environment_policy": {
+    "inherit": "core",
+    "set": {
+      "NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S": "8e172ec9f458f2e636fc69a1b8c68c217f6bb8d10c41f70a05a0878b73863701",
+      "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1"
+    }
+  },
+  "hooks": {
+    "state": {
+      "browser@openai-bundled:plugin.json#hooks[0]:subagent_stop:0:0": {
+        "trusted_hash": "sha256:2d941ada38ef1d54b6f5751c877d2219e81069061b50da10e4a8d7cd8896114d"
+      },
+      "browser@openai-bundled:plugin.json#hooks[0]:stop:0:0": {
+        "trusted_hash": "sha256:317a07045dfc95aef2e80c55428a2f817e2768be867e3b1ef29a73da8636ae7f"
+      },
+      "chrome@openai-bundled:plugin.json#hooks[0]:subagent_stop:0:0": {
+        "trusted_hash": "sha256:2d941ada38ef1d54b6f5751c877d2219e81069061b50da10e4a8d7cd8896114d"
+      },
+      "chrome@openai-bundled:plugin.json#hooks[0]:stop:0:0": {
+        "trusted_hash": "sha256:317a07045dfc95aef2e80c55428a2f817e2768be867e3b1ef29a73da8636ae7f"
+      },
+      "claude-mem@claude-mem-local:hooks/codex-hooks.json:pre_tool_use:0:0": {
+        "trusted_hash": "sha256:177a0293340ff6d4a793d435a1bba730a069f0664b3b275b4f15abed30089334"
+      },
+      "claude-mem@claude-mem-local:hooks/codex-hooks.json:post_tool_use:0:0": {
+        "trusted_hash": "sha256:253d6db155d3738960aaa21f5006b2d7b1ce43540838ca1c193b0dc0eb1759cd"
+      },
+      "claude-mem@claude-mem-local:hooks/codex-hooks.json:session_start:0:0": {
+        "trusted_hash": "sha256:82fd37a7f798e33dc5e984240745ac85fda910047d8e464bb64dc823ab405b61"
+      },
+      "claude-mem@claude-mem-local:hooks/codex-hooks.json:user_prompt_submit:0:0": {
+        "trusted_hash": "sha256:3d14ab0e72ebbb305faebaa68ea9d0d04631f56bbd97f44a8cded4b666c46bde"
+      },
+      "claude-mem@claude-mem-local:hooks/codex-hooks.json:stop:0:0": {
+        "trusted_hash": "sha256:65e274283818762a3c115db9988579e8d6c882935b57e6de97d00e94d176605a"
+      },
+      "computer-use@openai-bundled:plugin.json#hooks[0]:subagent_stop:0:0": {
+        "trusted_hash": "sha256:2d941ada38ef1d54b6f5751c877d2219e81069061b50da10e4a8d7cd8896114d"
+      },
+      "computer-use@openai-bundled:plugin.json#hooks[0]:stop:0:0": {
+        "trusted_hash": "sha256:317a07045dfc95aef2e80c55428a2f817e2768be867e3b1ef29a73da8636ae7f"
+      },
+      "unified-computer-use@openai-bundled:plugin.json#hooks[0]:subagent_stop:0:0": {
+        "trusted_hash": "sha256:9dc8e6e56fe1aaed56eba99d13697c5e0737ee0980c5437991b3480efef75667"
+      },
+      "unified-computer-use@openai-bundled:plugin.json#hooks[0]:stop:0:0": {
+        "trusted_hash": "sha256:f41fe6e03250f6b7048987873f93fb818aaef2f9a068e21a9899a7ac3d78659b"
+      }
+    }
+  },
+  "model_providers": {
+    "bonsai-local": {
+      "stream_idle_timeout_ms": 120000,
+      "stream_max_retries": 0,
+      "request_max_retries": 0,
+      "supports_websockets": false,
+      "requires_openai_auth": false,
+      "wire_api": "responses",
+      "base_url": "http://127.0.0.1:8081/v1",
+      "name": "Bonsai Heretic Local"
+    }
+  },
+  "memories": {
+    "generate_memories": true,
+    "use_memories": true
+  },
+  "apps": {
+    "asdk_app_6a3293e129088191abf0875820e839da": {
+      "enabled": false
+    },
+    "asdk_app_695cdd7e863c819192b88beffc2033b6": {
+      "enabled": false
+    },
+    "connector_69312da8e4dc81919370cb86fd172b6c": {
+      "enabled": false
+    },
+    "asdk_app_6965faefe2b081919a998e14aa25f738": {
+      "enabled": false
+    },
+    "connector_68df038e0ba48191908c8434991bbac2": {
+      "enabled": false
+    }
+  },
+  "skills": {
+    "config": [
+      {
+        "path": "__AGENT_HOME__/.agents/skills/dispatching-parallel-agents/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.agents/skills/executing-plans/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.agents/skills/paseo-committee/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.agents/skills/paseo-handoff/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.agents/skills/paseo-help/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.agents/skills/paseo-loop/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.agents/skills/paseo-plugin/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.agents/skills/receiving-code-review/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.agents/skills/systematic-debugging/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.agents/skills/using-git-worktrees/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.agents/skills/verification-before-completion/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/ai-slop-cleaner/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/analyze/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/ask/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/autopilot/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/autoresearch/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/best-practice-research/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/cancel/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/code-review/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/configure-notifications/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/deep-interview/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/design/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/doctor/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/hud/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/omx-setup/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/performance-goal/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/plan/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/ralplan/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/skill/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/team/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/ultragoal/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/ultraqa/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/visual-ralph/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/wiki/SKILL.md",
+        "enabled": false
+      },
+      {
+        "path": "__AGENT_HOME__/.codex/skills/worker/SKILL.md",
+        "enabled": false
+      }
+    ]
+  }
+}

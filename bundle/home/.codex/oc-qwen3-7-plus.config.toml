@@ -1,0 +1,3 @@
+# OpenCode Go: Qwen3.7 Plus - generated, safe to delete.
+model = "qwen3.7-plus"
+model_provider = "opencode-go"

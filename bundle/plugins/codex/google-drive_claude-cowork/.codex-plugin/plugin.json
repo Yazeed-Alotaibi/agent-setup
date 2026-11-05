@@ -1,0 +1,9 @@
+{
+  "description": "Access Google Drive files and folders — search, read, upload, share, and export Docs and Sheets.",
+  "name": "google-drive",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anthropic"
+  },
+  "homepage": "https://github.com/anthropics/claude-tag-plugins"
+}

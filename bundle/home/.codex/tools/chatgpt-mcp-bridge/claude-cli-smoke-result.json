@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "is_error": false,
+  "result": "READY.",
+  "total_cost_usd": 0.001325,
+  "models": [
+    "opencode-go/deepseek-v4-pro"
+  ]
+}

@@ -1,0 +1,124 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# THE DIAGRAM'S CONTENT.  This is the file you edit.
+# Nothing here mentions a position, a size or a colour — those are worked out
+# for you when you build.  Add a node, delete one, reorder them: the layout and
+# every arrow are recomputed from scratch.
+#
+# Keep every piece of text in "double quotes".  Commas and question marks are
+# punctuation to you, but syntax to YAML, and the quotes settle the argument.
+# ─────────────────────────────────────────────────────────────────────────────
+
+title: "How to Structure Claude Files"
+subtitle: "Skills & plugins — where every file goes"
+footer: >-
+  kebab-case every name   ·   only create the folders you actually use   ·
+  component folders sit at the plugin root, never inside .claude-plugin/
+
+start: "You want to extend Claude"
+
+decision:                                # one list entry per line of the diamond
+  - "One focused capability,"
+  - "or a bundle?"
+
+# Each branch becomes one column.  Add a third and the canvas widens by itself.
+branches:
+  - id: skill
+    header: "BUILD A SKILL"
+    accent: skill                        # -> tokens.yaml
+    edge_label: "just one thing"
+    nodes:
+      - title: "skill-name/"
+        mono: true                       # render the title in a monospace face
+        subs:
+          - "a folder — kebab-case, no spaces"
+      - title: "SKILL.md"
+        mono: true
+        subs:
+          - "REQUIRED — the only file you must have"
+      - title: "YAML frontmatter"
+        subs:
+          - "name:  +  description:"
+          - "the description is what makes Claude reach for it"
+      - title: "Markdown body"
+        subs:
+          - "the real instructions — aim under ~500 lines"
+
+    # Optional block: a decision, a row of side-boxes, and a bypass edge.
+    # Delete this whole key and the branch flows straight to `package`.
+    optional:
+      decision:
+        - "Need supporting"
+        - "material?"
+      yes_label: "yes"
+      no_label: "no"
+      items:
+        - title: "scripts/"
+          subs:
+            - "code that runs,"
+            - "for repeat work"
+        - title: "references/"
+          subs:
+            - "extra docs, read"
+            - "only when needed"
+        - title: "assets/"
+          subs:
+            - "templates, icons,"
+            - "fonts for output"
+
+    package:
+      title: "Package → skill-name.skill"
+      mono: true
+      subs:
+        - "it's just a zip of the folder"
+
+  - id: plugin
+    header: "BUILD A PLUGIN"
+    accent: plugin
+    edge_label: "several things + connectors"
+    nodes:
+      - title: "plugin-name/"
+        mono: true
+        subs:
+          - "a folder — kebab-case, no spaces"
+      - title: ".claude-plugin/plugin.json"
+        mono: true
+        subs:
+          - "REQUIRED — the manifest"
+          - "name, version, description, author"
+      - title: "skills/<name>/SKILL.md"
+        mono: true
+        subs:
+          - "one sub-folder per skill —"
+          - "same layout as the left column"
+      - title: "agents/*.md"
+        mono: true
+        muted: true                      # subtle fill = "this one is optional"
+        subs:
+          - "optional — subagent definitions"
+      - title: ".mcp.json"
+        mono: true
+        muted: true
+        subs:
+          - "optional — connectors / MCP servers"
+      - title: "README.md"
+        mono: true
+        subs:
+          - "what the plugin does, in plain words"
+    package:
+      title: "Package → plugin-name.plugin"
+      mono: true
+      subs:
+        - "a zip of the folder"
+
+end: "Install & share — Claude picks it up automatically"
+
+panel:
+  title: "Why the folders matter"
+  subtitle: "progressive disclosure — 3 loading levels"
+  items:
+    - label: "name + description"
+      desc: "always in context (~100 words)"
+    - label: "SKILL.md body"
+      desc: "loads only when the skill triggers"
+    - label: "scripts / references / assets"
+      desc: "loaded on demand, or never"

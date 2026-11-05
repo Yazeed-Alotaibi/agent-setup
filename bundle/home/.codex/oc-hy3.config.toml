@@ -1,0 +1,4 @@
+# OpenCode Go: Hy3 - generated, safe to delete.
+model = "hy3"
+model_provider = "opencode-go"
+model_reasoning_effort = "low"

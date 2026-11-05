@@ -1,0 +1,57 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "email": "support@openai.com",
+    "name": "OpenAI",
+    "url": "https://openai.com/"
+  },
+  "description": "Develop AI apps and agents with OpenAI best practices",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/setup/SKILL.md"
+    }
+  },
+  "homepage": "https://platform.openai.com/",
+  "interface": {
+    "brandColor": "#10A37F",
+    "brandColorDark": "#5CEFCB",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "category": "Developer Tools",
+    "composerIcon": "./assets/composer-icon.png",
+    "defaultPrompt": [
+      "Create an OpenAI API key to use in this project",
+      "Build an agent with the Agents API",
+      "Help me diagnose an API error"
+    ],
+    "developerName": "OpenAI",
+    "displayName": "OpenAI Developers",
+    "logo": "./assets/logo.png",
+    "longDescription": "Use OpenAI Developers to build AI applications and agents. Optimize your existing API integration with our latest models and best practices, and build multimodal experiences with voice and image models. Build agents with the Agents API and OpenAI-hosted sandboxes, and create voice agents with the new GPT Live bidirectional model. Build browser and desktop automation with OpenAI SDK tools. Get best practices to improve your prompts and diagnose API errors.",
+    "privacyPolicyURL": "https://openai.com/policies/privacy-policy/",
+    "screenshots": [],
+    "shortDescription": "Develop AI apps and agents with OpenAI best practices",
+    "termsOfServiceURL": "https://openai.com/policies/row-terms-of-use/",
+    "websiteURL": "https://platform.openai.com/"
+  },
+  "keywords": [
+    "openai-platform",
+    "api-key",
+    "agents-api",
+    "agents-sdk",
+    "agents",
+    "computer-use",
+    "mcp",
+    "codex",
+    "devday"
+  ],
+  "license": "Proprietary",
+  "mcpServers": "./.mcp.json",
+  "name": "openai-developers",
+  "repository": "https://github.com/openai/openai/tree/master/chatgpt/oai-maintained-plugins/plugins/openai-developers",
+  "skills": "./skills/",
+  "version": "1.3.13"
+}

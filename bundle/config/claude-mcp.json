@@ -1,0 +1,61 @@
+{
+  "mcpServers": {
+    "semble": {
+      "command": "__AGENT_HOME__\\.local\\bin\\semble.exe",
+      "args": [],
+      "type": "stdio",
+      "env": {
+        "SEMBLE_MCP_IDLE_TIMEOUT": "300"
+      }
+    },
+    "node_repl": {
+      "command": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_repl.exe",
+      "args": [],
+      "env": {
+        "NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS": "1000",
+        "NODE_REPL_NODE_MODULE_DIRS": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules",
+        "NODE_REPL_NODE_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node.exe",
+        "NODE_REPL_TRUSTED_CODE_PATHS": "__AGENT_HOME__\\.codex;__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\9c26d707817e90a7\\bin\\node_modules",
+        "CODEX_HOME": "__AGENT_HOME__\\.codex",
+        "BROWSER_USE_AVAILABLE_BACKENDS": "chrome,iab,mcpapps",
+        "BROWSER_USE_TINYSKY_ENABLED": "1",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER": "",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME": "",
+        "BROWSER_USE_CODEX_APP_BUILD_FLAVOR": "prod",
+        "BROWSER_USE_CODEX_APP_VERSION": "26.1029.61003",
+        "NODE_REPL_TRUSTED_SERVICES": "{\"browser\":\"__AGENT_HOME__/.codex/plugins/cache/openai-bundled/browser/26.1029.61003/scripts/browser-service.mjs\",\"sky\":\"@oai/sky/service\"}",
+        "SKY_CUA_NATIVE_PIPE": "1",
+        "SKY_CUA_NATIVE_PIPE_DIRECTORY": "\\\\.\\pipe\\codex-computer-use-e2084952-50fe-4f34-80c3-36454d3d4b17",
+        "CODEX_CLI_PATH": "__AGENT_HOME__\\AppData\\Local\\OpenAI\\Codex\\bin\\a159911ff70742e9\\codex.exe",
+        "NODE_REPL_UNTRUSTED_ENV_ALLOWLIST": "CODEX_WINDOWS_REGISTERED_CORE",
+        "NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE": ""
+      }
+    },
+    "playwright-mcp": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@playwright/mcp"
+      ]
+    },
+    "windows-mcp": {
+      "type": "stdio",
+      "command": "__AGENT_HOME__\\.local\\bin\\windows-mcp.exe",
+      "args": [
+        "serve"
+      ],
+      "env": {}
+    },
+    "models-gateway": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "__AGENT_HOME__\\ClaudeRemote\\models-mcp.js"
+      ],
+      "env": {}
+    }
+  }
+}

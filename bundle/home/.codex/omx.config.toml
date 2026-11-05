@@ -1,0 +1,294 @@
+# Explicit OMX guidance/skills/roles only; native Codex stays the global default.
+developer_instructions = "OMX was explicitly selected for this session. Read __AGENT_HOME__/.codex/omx-opt-in/AGENTS.md and use the requested OMX workflow. Do not restore global integrations or run omx setup. Global OMX lifecycle hooks remain disconnected; do not claim hook-dependent persistence is active."
+
+[[skills.config]]
+path = "__AGENT_HOME__/.agents/skills/dispatching-parallel-agents/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.agents/skills/executing-plans/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.agents/skills/paseo-committee/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.agents/skills/paseo-handoff/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.agents/skills/paseo-help/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.agents/skills/paseo-loop/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.agents/skills/paseo-plugin/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.agents/skills/receiving-code-review/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.agents/skills/systematic-debugging/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.agents/skills/using-git-worktrees/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.agents/skills/verification-before-completion/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/ai-slop-cleaner/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/analyze/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/ask/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/autopilot/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/autoresearch/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/best-practice-research/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/cancel/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/code-review/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/configure-notifications/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/deep-interview/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/design/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/doctor/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/hud/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/omx-setup/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/performance-goal/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/plan/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/ralplan/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/skill/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/team/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/ultragoal/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/ultraqa/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/visual-ralph/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/wiki/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/worker/SKILL.md"
+enabled = false
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/ai-slop-cleaner/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/analyze/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/ask/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/autopilot/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/autoresearch/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/best-practice-research/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/cancel/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/code-review/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/configure-notifications/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/deep-interview/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/design/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/doctor/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/hud/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/omx-setup/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/performance-goal/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/plan/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/ralplan/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/skill/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/team/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/ultragoal/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/ultraqa/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/visual-ralph/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/wiki/SKILL.md"
+enabled = true
+
+[[skills.config]]
+path = "__AGENT_HOME__/.codex/skills/worker/SKILL.md"
+enabled = true
+
+[agents."analyst"]
+description = "Requirements clarity, acceptance criteria, hidden constraints"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/analyst.toml"
+
+[agents."critic"]
+description = "Plan/design critical challenge and review"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/critic.toml"
+
+[agents."debugger"]
+description = "Root-cause analysis, regression isolation, failure diagnosis"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/debugger.toml"
+
+[agents."dependency-expert"]
+description = "External SDK/API/package evaluation"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/dependency-expert.toml"
+
+[agents."designer"]
+description = "UX/UI architecture, interaction design"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/designer.toml"
+
+[agents."executor"]
+description = "Code implementation, refactoring, feature work"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/executor.toml"
+
+[agents."explore"]
+description = "Fast codebase search and file/symbol mapping"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/explore.toml"
+
+[agents."git-master"]
+description = "Commit strategy, history hygiene, rebasing"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/git-master.toml"
+
+[agents."researcher"]
+description = "External documentation and reference research"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/researcher.toml"
+
+[agents."team-executor"]
+description = "Supervised team execution for conservative delivery lanes"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/team-executor.toml"
+
+[agents."test-engineer"]
+description = "Test strategy, coverage, flaky-test hardening"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/test-engineer.toml"
+
+[agents."verifier"]
+description = "Completion evidence, claim validation, test adequacy"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/verifier.toml"
+
+[agents."vision"]
+description = "Image/screenshot/diagram analysis"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/vision.toml"
+
+[agents."writer"]
+description = "Documentation, migration notes, user guidance"
+config_file = "__AGENT_HOME__/.codex/omx-opt-in/agents/writer.toml"

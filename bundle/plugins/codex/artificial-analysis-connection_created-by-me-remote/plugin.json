@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "yaz.otb.sa@gmail.com",
+    "name": "Yazeed Alotaibi"
+  },
+  "description": "Private connection to the official Artificial Analysis MCP server for live AI model benchmarks, prices, speed and provider performance.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "defaultPrompt": "Compare AI models using live Artificial Analysis intelligence, price and speed data.",
+        "developerName": "Yazeed Alotaibi",
+        "displayName": "Artificial Analysis",
+        "longDescription": "Connect to the official Artificial Analysis MCP server to read current model evaluations, pricing, speed, and provider measurements. Requires Artificial Analysis sign-in. This private connection package is configured for Yazeed; it is not an official published app.",
+        "shortDescription": "Live AI model benchmarks"
+      }
+    }
+  },
+  "homepage": "https://artificialanalysis.ai/",
+  "name": "artificial-analysis-connection",
+  "version": "0.1.0"
+}

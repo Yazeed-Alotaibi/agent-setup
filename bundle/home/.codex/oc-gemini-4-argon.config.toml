@@ -1,0 +1,4 @@
+# OpenCode Go: Gemini 4 Argon - generated, safe to delete.
+model = "gemini-4-argon"
+model_provider = "opencode-go"
+model_reasoning_effort = "low"

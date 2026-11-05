@@ -1,0 +1,24 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Binance"
+  },
+  "description": "Binance for ChatGPT lets you access and explore Binance public, read-only market data using natural language. Retrieve current and historical prices, order books, recent trades, candlesticks (klines), and exchange metadata across Spot, Futures, and Options. No authentication is required. This app does not access user accounts and does not support trading or transactions.\n\nMarket data is provided “as is” from Binance’s public APIs and may be delayed, incomplete, or subject to change. This information is for informational purposes only and should not be relied upon for trading or financial decisions. Binance makes no representations or warranties regarding accuracy or timeliness and disclaims all liability arising from use of this data.",
+  "interface": {
+    "capabilities": [],
+    "category": "Finance",
+    "defaultPrompt": [
+      "What is the 24 hour price change and volume for BTCUSDT in USD-M Futures?"
+    ],
+    "developerName": "Binance",
+    "displayName": "Binance",
+    "longDescription": "Binance for ChatGPT lets you access and explore Binance public, read-only market data using natural language. Retrieve current and historical prices, order books, recent trades, candlesticks (klines), and exchange metadata across Spot, Futures, and Options. No authentication is required. This app does not access user accounts and does not support trading or transactions.\n\nMarket data is provided “as is” from Binance’s public APIs and may be delayed, incomplete, or subject to change. This information is for informational purposes only and should not be relied upon for trading or financial decisions. Binance makes no representations or warranties regarding accuracy or timeliness and disclaims all liability arising from use of this data.",
+    "privacyPolicyURL": "https://www.binance.com/en/privacy",
+    "shortDescription": "Explore Binance market data",
+    "supportURL": "https://www.binance.com/en/support",
+    "termsOfServiceURL": "https://www.binance.com/en/terms",
+    "websiteURL": "https://www.binance.com"
+  },
+  "name": "binance",
+  "version": "5.0.1"
+}

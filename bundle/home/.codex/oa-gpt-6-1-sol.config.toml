@@ -1,0 +1,5 @@
+# OpenAI subscription: GPT-6.1-Sol - generated, safe to delete.
+model = "gpt-6.1-sol"
+model_provider = "openai"
+model_catalog_json = "__AGENT_HOME__/.codex/openai-subscription-models.json"
+model_reasoning_effort = "low"

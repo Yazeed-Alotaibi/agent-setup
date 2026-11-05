@@ -1,0 +1,25 @@
+{
+  "author": {
+    "name": "Desktop Commander"
+  },
+  "description": "Desktop Commander gives ChatGPT access to your computer, so it can work on it directly rather than telling you what to do. It reads the files, runs the commands, and sees the results itself, then continues from there.\n\nIt connects to your own machine: a laptop, a desktop, or a server. Not a cloud environment. Your actual files and programs, in an ordinary ChatGPT conversation.\n\nCommon uses:\n\n- Files and documents: finding things, comparing versions, renaming and sorting, searching large local archives\n- Code and projects: writing, running and fixing code on your own machine\n- Servers and devices: checking a VPS, deploying a change, reading logs, home automation\n- Troubleshooting: why a program won't start, a disk that's filled up, a service that stopped working\n\nTo set it up, install Desktop Commander on the machine you want ChatGPT to reach and sign in with your email.\n\nYou choose which machine it connects to, and you can disconnect at any time. The machine needs to be on and online. You can use it from anywhere you're signed in to ChatGPT, including a phone.",
+  "interface": {
+    "capabilities": [],
+    "category": "Developer Tools",
+    "defaultPrompt": null,
+    "developerName": "Desktop Commander",
+    "displayName": "Remote Desktop Commander",
+    "longDescription": "Desktop Commander gives ChatGPT access to your computer, so it can work on it directly rather than telling you what to do. It reads the files, runs the commands, and sees the results itself, then continues from there.\n\nIt connects to your own machine: a laptop, a desktop, or a server. Not a cloud environment. Your actual files and programs, in an ordinary ChatGPT conversation.\n\nCommon uses:\n\n- Files and documents: finding things, comparing versions, renaming and sorting, searching large local archives\n- Code and projects: writing, running and fixing code on your own machine\n- Servers and devices: checking a VPS, deploying a change, reading logs, home automation\n- Troubleshooting: why a program won't start, a disk that's filled up, a service that stopped working\n\nTo set it up, install Desktop Commander on the machine you want ChatGPT to reach and sign in with your email.\n\nYou choose which machine it connects to, and you can disconnect at any time. The machine needs to be on and online. You can use it from anywhere you're signed in to ChatGPT, including a phone.",
+    "privacyPolicyURL": "https://legal.desktopcommander.app/#/remote_privacy_policy",
+    "shortDescription": "Use your computer from chat",
+    "supportURL": "https://mcp.desktopcommander.app/",
+    "termsOfServiceURL": "https://legal.desktopcommander.app/#/terms_of_service",
+    "websiteURL": "https://mcp.desktopcommander.app",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  },
+  "name": "app-6a057d268ebc81919918d37eec718425",
+  "version": "2.0.3",
+  "mcpServers": "./.mcp.json",
+  "apps": "./.app.json"
+}

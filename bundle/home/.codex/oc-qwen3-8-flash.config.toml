@@ -1,0 +1,4 @@
+# OpenCode Go: Qwen3.8 Flash - generated, safe to delete.
+model = "qwen3.8-flash"
+model_provider = "opencode-go"
+model_reasoning_effort = "low"

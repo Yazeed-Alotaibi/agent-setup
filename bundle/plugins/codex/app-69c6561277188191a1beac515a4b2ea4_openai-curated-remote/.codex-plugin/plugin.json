@@ -1,0 +1,24 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Whimsical, Inc."
+  },
+  "description": "Whimsical app extends ChatGPT with a powerful whiteboard:\n· Ask @whimsical to generate beautiful flowcharts, mind maps, wireframes, sequence diagrams, sticky notes or other type of visual content based on your current conversation. \n· Update it with follow-up prompts or open in Whimsical app to edit, share and collaborate.  \n· Search and reference existing whiteboards from your Whimsical workspace.",
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "defaultPrompt": [
+      "read the attached code and visualize the architecture.",
+      "Create a desktop and mobile wireframe underneath the 'focus areas' mindmap"
+    ],
+    "developerName": "Whimsical, Inc.",
+    "displayName": "Whimsical",
+    "longDescription": "Whimsical app extends ChatGPT with a powerful whiteboard:\n· Ask @whimsical to generate beautiful flowcharts, mind maps, wireframes, sequence diagrams, sticky notes or other type of visual content based on your current conversation. \n· Update it with follow-up prompts or open in Whimsical app to edit, share and collaborate.  \n· Search and reference existing whiteboards from your Whimsical workspace.",
+    "privacyPolicyURL": "https://whimsical.com/terms/privacy",
+    "shortDescription": "Create diagrams and wireframes",
+    "termsOfServiceURL": "https://whimsical.com/terms",
+    "websiteURL": "https://whimsical.com/"
+  },
+  "name": "app-69c6561277188191a1beac515a4b2ea4",
+  "version": "2.0.0"
+}

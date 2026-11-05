@@ -1,0 +1,15 @@
+{
+  "server": "node_repl",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "bridge-ok"
+      }
+    ],
+    "isError": false,
+    "_meta": {
+      "codex/nodeReplExecutionDurationMs": 0
+    }
+  }
+}

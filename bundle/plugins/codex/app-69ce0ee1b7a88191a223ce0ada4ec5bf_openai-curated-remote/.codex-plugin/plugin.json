@@ -1,0 +1,25 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Maverick Works"
+  },
+  "description": "3Min API lets you create REST APIs without writing backend code. Define a JSON schema, and get full CRUD endpoints with automatic webhook delivery, sandbox/production separation, real-time logs, and usage statistics. Manage everything through natural language — create endpoints, test API calls, search logs, invite collaborators, deploy to production, and generate ready-to-paste WordPress plugin snippets that render your endpoints on any WordPress page.",
+  "interface": {
+    "capabilities": [],
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "List my 3Min API endpoints.",
+      "Show Order Collection fields.",
+      "Find Order Collection logs for customer \"mike\"."
+    ],
+    "developerName": "Maverick Works",
+    "displayName": "3Min API",
+    "longDescription": "3Min API lets you create REST APIs without writing backend code. Define a JSON schema, and get full CRUD endpoints with automatic webhook delivery, sandbox/production separation, real-time logs, and usage statistics. Manage everything through natural language — create endpoints, test API calls, search logs, invite collaborators, deploy to production, and generate ready-to-paste WordPress plugin snippets that render your endpoints on any WordPress page.",
+    "privacyPolicyURL": "https://3minapi.com/privacy",
+    "shortDescription": "Create APIs without coding",
+    "termsOfServiceURL": "https://3minapi.com/terms",
+    "websiteURL": "https://3minapi.com"
+  },
+  "name": "app-69ce0ee1b7a88191a223ce0ada4ec5bf",
+  "version": "2.0.0"
+}

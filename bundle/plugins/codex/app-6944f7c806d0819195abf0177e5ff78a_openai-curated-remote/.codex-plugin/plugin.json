@@ -1,0 +1,25 @@
+{
+  "apps": "./.app.json",
+  "author": {
+    "name": "Sider AI"
+  },
+  "description": "Visualize files and topics with interactive Knowledge Graphs. Transform your documents into structured networks where you can simply click nodes to explain concepts and clarify relationships instantly—making complex information easy to digest.\n\n- Interactive Exploration: Go beyond a static image. Interact with the graph to understand the underlying logic.\n\n- Explain Concepts: Click on any node to get a clear definition and background.\n\n- Clarify Relationships: Click on any connecting line to get an instant explanation of how two concepts are related (e.g., cause-and-effect).\n\n\nIdeal Use Cases: For researchers, students, and analysts who need to visualize complex relationships in files or topics through interactive exploration.\n\n\nHow to Use in ChatGPT\n\n1. Connect App: Connect Ace Knowledge Graph to ChatGPT.\n\n2. Trigger: Type “@Ace Knowledge Graph”.\n\nSample prompts:\n\n- \"@Ace Knowledge Graph Research the technical principles of LLMs and generate a knowledge graph.\"\n\n- \"@Ace Knowledge Graph Create a knowledge graph mapping out a modern web development stack.\"\n\n- \"@Ace Knowledge Graph make a knowledge graph showing how cybersecurity threats and defenses relate.\"",
+  "interface": {
+    "capabilities": [],
+    "category": "Education & Research",
+    "defaultPrompt": [
+      "Ace Knowledge Graph Help me understand React ecosystem.",
+      "Ace Knowledge Graph Show me my knowledge graphs."
+    ],
+    "developerName": "Sider AI",
+    "displayName": "Ace Knowledge Graph",
+    "longDescription": "Visualize files and topics with interactive Knowledge Graphs. Transform your documents into structured networks where you can simply click nodes to explain concepts and clarify relationships instantly—making complex information easy to digest.\n\n- Interactive Exploration: Go beyond a static image. Interact with the graph to understand the underlying logic.\n\n- Explain Concepts: Click on any node to get a clear definition and background.\n\n- Clarify Relationships: Click on any connecting line to get an instant explanation of how two concepts are related (e.g., cause-and-effect).\n\n\nIdeal Use Cases: For researchers, students, and analysts who need to visualize complex relationships in files or topics through interactive exploration.\n\n\nHow to Use in ChatGPT\n\n1. Connect App: Connect Ace Knowledge Graph to ChatGPT.\n\n2. Trigger: Type “@Ace Knowledge Graph”.\n\nSample prompts:\n\n- \"@Ace Knowledge Graph Research the technical principles of LLMs and generate a knowledge graph.\"\n\n- \"@Ace Knowledge Graph Create a knowledge graph mapping out a modern web development stack.\"\n\n- \"@Ace Knowledge Graph make a knowledge graph showing how cybersecurity threats and defenses relate.\"",
+    "privacyPolicyURL": "https://sider.ai/policies/privacy",
+    "shortDescription": "Turn Docs & Topics to Graphs",
+    "supportURL": "https://sider.ai/help-center",
+    "termsOfServiceURL": "https://sider.ai/policies/terms",
+    "websiteURL": "https://sider.ai"
+  },
+  "name": "app-6944f7c806d0819195abf0177e5ff78a",
+  "version": "2.0.0"
+}

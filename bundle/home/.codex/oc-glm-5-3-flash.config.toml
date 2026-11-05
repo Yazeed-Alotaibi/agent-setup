@@ -1,0 +1,4 @@
+# OpenCode Go: GLM-5.3-Flash - generated, safe to delete.
+model = "glm-5.3-flash"
+model_provider = "opencode-go"
+model_reasoning_effort = "low"
