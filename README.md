@@ -13,6 +13,8 @@ python bootstrap.py install --target all --plugins
 python bootstrap.py doctor
 ```
 
+**Windows:** use a short checkout path, for example `C:\src\agent-setup`. Deeply nested bundled assets can exceed the Windows path-length limit in long Desktop/OneDrive/temp paths. Setup checks for inaccessible files before writing.
+
 On macOS/Linux, use `python3` if `python` is unavailable. Windows PowerShell shortcut: `./setup.ps1 --target all --plugins`. Shell shortcut: `sh setup.sh --target all --plugins`.
 
 **Then sign in:** start `claude`, run `codex login`, and authenticate the MCPs you need. Follow [SIGN_IN.md](docs/SIGN_IN.md). Existing credentials are preserved when merging settings.

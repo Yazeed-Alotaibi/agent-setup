@@ -439,6 +439,12 @@ def restore_plugins(entries, args, writer):
 
 
 def install(args):
+    # Windows may silently hide files beyond its configured path-length limit.
+    # Refuse an incomplete snapshot instead of skipping those skill assets.
+    for relative in load_json(ROOT / "manifests/checksums.json", {}):
+        if not inside(ROOT, relative).is_file():
+            raise ValueError("Snapshot file is missing or inaccessible: " + relative +
+                             ". On Windows, clone to a short path such as C:/src/agent-setup, then retry.")
     writer = Writer(args.home, args.dry_run)
     plugins, mcps = read_manifests()
     ready = {"claude": {}, "codex": {}, "generic": {}}
